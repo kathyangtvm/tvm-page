@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chipletz, Inc. 公司概況</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#efebe3; --card:#fbf9f5; --ink:#1f1d1a; --ink2:#55514a; --ink3:#8a847a;
+  --line:#e2dccf; --soft:#f3efe7; --accent:#8c7a5b;
+  --cz:#1f5fa8; --cz-soft:#e2ecf8; --ase:#2f7d5b; --ase-soft:#e1f2e9; --skc:#c2410c; --skc-soft:#fdebe1;
+  --warn:#9a6700; --warn-soft:#fff3d6;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#16140f; --card:#1f1c17; --ink:#f1ece2; --ink2:#c9c1b2; --ink3:#968e80;
+    --line:#37322a; --soft:#2a261f; --accent:#c2ab82;
+    --cz:#5b9be6; --cz-soft:#1b2a3d; --ase:#4cc38a; --ase-soft:#15301f; --skc:#f08a55; --skc-soft:#3a2219;
+    --warn:#e0a92e; --warn-soft:#352a12;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#16140f; --card:#1f1c17; --ink:#f1ece2; --ink2:#c9c1b2; --ink3:#968e80;
+  --line:#37322a; --soft:#2a261f; --accent:#c2ab82;
+  --cz:#5b9be6; --cz-soft:#1b2a3d; --ase:#4cc38a; --ase-soft:#15301f; --skc:#f08a55; --skc-soft:#3a2219;
+  --warn:#e0a92e; --warn-soft:#352a12;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.65;font-size:15px}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 16px 60px}
+h1{font-size:26px;margin:0 0 4px}
+h2{font-size:19px;margin:0 0 14px;display:flex;align-items:center;gap:10px}
+h2 .no{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--card);font-size:13px;align-items:center;justify-content:center;flex:none}
+h3{font-size:15.5px;margin:20px 0 8px}
+.lhs{font-size:13px;color:var(--ink3);font-weight:400}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:18px}
+p{margin:6px 0}
+a{color:var(--cz)}
+sup a{color:var(--ink3);text-decoration:none;font-size:11px;margin-left:1px}
+.tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:999px;font-weight:600;white-space:nowrap;vertical-align:1px;margin-left:4px}
+.media{background:var(--warn-soft);color:var(--warn)}
+.one{background:transparent;color:var(--accent);border:1px dashed var(--accent);padding:0 6px}
+.third{background:var(--soft);color:var(--ink2)}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--ink2);flex-wrap:wrap;margin-top:10px;align-items:center}
+.asof{margin-left:auto;color:var(--ink3)}
+.note{font-size:13px;color:var(--ink2);background:var(--soft);border-left:3px solid var(--accent);padding:8px 12px;border-radius:0 8px 8px 0;margin:10px 0}
+.diff{font-size:13px;color:var(--warn);background:var(--warn-soft);padding:6px 10px;border-radius:8px;margin:6px 0;display:block}
+nav.toc{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+nav.toc a{color:var(--ink2);text-decoration:none;border-bottom:1px solid var(--line)}
+nav.toc a:hover{color:var(--ink)}
+/* conclusions */
+.concl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.cc{border-radius:12px;padding:16px;background:var(--soft);border-top:4px solid var(--cz)}
+.cc.a{border-top-color:var(--ase)} .cc.s{border-top-color:var(--accent)}
+.cc b{display:block;font-size:16px;margin-bottom:6px}
+.cc ul{margin:0;padding-left:18px;font-size:14px;color:var(--ink2)}
+.cc li{margin:4px 0}
+/* tables */
+.tbl-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+thead th{background:var(--soft);font-weight:600;color:var(--ink2);white-space:nowrap}
+tbody th{font-weight:600;white-space:nowrap;color:var(--ink2);width:150px}
+td small{color:var(--ink3)}
+/* charts */
+.chart{margin:10px 0 4px}
+.chart svg{width:100%;height:auto;display:block}
+.chart .cap{font-size:12.5px;color:var(--ink3);margin-top:4px}
+.bar-row{display:grid;grid-template-columns:160px 1fr;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.bar-track{background:var(--soft);border-radius:6px;height:26px;position:relative}
+.bar{height:100%;border-radius:6px}
+.bar-val{position:absolute;left:10px;top:50%;transform:translateY(-50%);font-size:13px;color:#fff;font-weight:600}
+/* team */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.person{display:flex;gap:12px;background:var(--soft);border-radius:12px;padding:12px}
+.person img{width:72px;height:90px;object-fit:cover;border-radius:8px;flex:none;background:var(--line)}
+.person b{display:block}
+.person .role{font-size:13px;color:var(--cz);font-weight:600}
+.person p{font-size:13px;color:var(--ink2);margin:4px 0 0}
+/* tech figures */
+.figs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
+.fig{background:var(--soft);border-radius:12px;padding:10px;text-align:center}
+.fig img{width:100%;max-width:220px;height:auto;border-radius:8px;background:var(--line);min-height:60px}
+.fig b{display:block;font-size:14px;margin-top:6px}
+.fig span{font-size:12.5px;color:var(--ink2)}
+.fig .cr{font-size:11px;color:var(--ink3);display:block;margin-top:2px}
+img{max-width:100%}
+/* timeline */
+.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line)}
+.tl li{position:relative;margin:0 0 14px;padding-left:10px}
+.tl li::before{content:"";position:absolute;left:-25px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--cz)}
+.tl li.a::before{background:var(--ase)} .tl li.s::before{background:var(--skc)}
+.tl .d{font-weight:700;font-size:14px;display:block}
+.tl .t{font-size:14px;color:var(--ink2)}
+/* sources */
+ol.src{font-size:13px;color:var(--ink2);padding-left:26px;margin:0}
+ol.src li{margin:4px 0;word-break:break-all}
+.hdlogo{height:34px;width:auto;background:#1f2a44;padding:6px 10px;border-radius:8px;margin-bottom:8px}
+@media (max-width:760px){.concl,.team,.figs{grid-template-columns:1fr}.bar-row{grid-template-columns:1fr}.asof{margin-left:0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <img class="hdlogo" src="https://static.wixstatic.com/media/763e6e_878a72b2325342658032cae1c4f18150~mv2.png" alt="Chipletz 標誌">
+  <h1>Chipletz, Inc. 公司概況</h1>
+  <div class="lhs">美國先進封裝基板設計公司｜官網 <a href="https://www.chipletz.com/" target="_blank" rel="noopener">chipletz.com</a></div>
+  <div class="legend">
+    <span><span class="tag media">媒體報導</span> 來源為媒體報導，公司未正式公告</span>
+    <span><span class="tag third">第三方資料庫</span> 來源為商業資料庫，非公司或股東公告</span>
+    <span><span class="tag one">單一來源</span> 目前僅有單一來源，可點選編號查閱原文</span>
+    <span class="asof">資料查核至 2026/11/30</span>
+  </div>
+  <nav class="toc" aria-label="目錄">
+    <a href="#s0">★ 結論</a><a href="#s1">1 公司基本資料</a><a href="#s2">2 Smart Substrate 技術</a><a href="#s3">3 股東與募資</a><a href="#s4">4 經營團隊</a><a href="#s5">5 時間軸</a><a href="#s6">6 SKC／Absolics 玻璃基板相關資訊</a><a href="#srcs">＃ 資料來源</a>
+  </nav>
+</header>
+
+<section id="s0">
+  <h2><span class="no">★</span>結論</h2>
+  <div class="concl">
+    <div class="cc">
+      <b>公司與產品</b>
+      <ul>
+        <li>2016 年在 AMD 內部以公司內創業（CIC）成立，2021 年分拆<sup><a href="#r3">[3]</a></sup></li>
+        <li>自稱「無晶圓廠基板供應商」（fabless substrate vendor），產品為 Smart Substrate™，官網說明可取代矽中介層（interposer）<sup><a href="#r1">[1]</a><a href="#r5">[5]</a></sup></li>
+        <li>未上市，總部在美國德州 Bee Cave<sup><a href="#r1">[1]</a></sup></li>
+      </ul>
+    </div>
+    <div class="cc a">
+      <b>主要股東</b>
+      <ul>
+        <li>日月光：18.74%（2025/12/31，日月光財報）<sup><a href="#r12">[12]</a></sup></li>
+        <li>SKC：約 12%（2023/9/11 公告；SKC 原文為約當值，最終比例待該輪募資結束確定）<sup><a href="#r3">[3]</a></sup></li>
+        <li>AMD：SKC 新聞稿列為股東，持股比例未公開<sup><a href="#r3">[3]</a></sup></li>
+      </ul>
+    </div>
+    <div class="cc s">
+      <b>營運現況</b>
+      <ul>
+        <li>營收、客戶名單、量產出貨：未查到公開資料</li>
+        <li>首批產品交付時程：Siemens 案例寫 2024 年初<sup><a href="#r6">[6]</a></sup>；LinkedIn 寫 2023 年初<sup><a href="#r22">[22]</a></sup></li>
+        <li>近期公開活動：2026/2 DesignCon 2026 發表論文<sup><a href="#r20">[20]</a></sup>；2026/3/3 取得美國專利<sup><a href="#r18">[18]</a></sup></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="s1">
+  <h2><span class="no">1</span>公司基本資料</h2>
+  <div class="tbl-wrap"><table><tbody>
+    <tr><th>公司全名</th><td>Chipletz, Inc.<sup><a href="#r1">[1]</a></sup></td></tr>
+    <tr><th>成立</th><td>2016 年於 AMD 內部以 CIC 形式成立，2021 年分拆<sup><a href="#r3">[3]</a></sup>；官網寫 2021 年登記設立（incorporated in 2021）<sup><a href="#r2">[2]</a></sup></td></tr>
+    <tr><th>總部</th><td>13301 Galleria Circle Suite B-250, Bee Cave, TX 78738, USA<sup><a href="#r1">[1]</a></sup>
+      <span class="diff">CB Insights 列為 7700 W Highway 71, Austin<span class="tag third">第三方資料庫</span><sup><a href="#r17">[17]</a></sup>，與官網不同；本報告以官網為準</span></td></tr>
+    <tr><th>業務定位</th><td>官網：提供 Smart Substrate™ 先進封裝產品<sup><a href="#r2">[2]</a></sup>。CEO 在 Siemens 案例中自稱「無晶圓廠基板供應商及小晶片整合商」（fabless substrate vendor and chiplet integrator）<sup><a href="#r5">[5]</a></sup>；日月光財報列為「無晶圓廠基板設計公司」（fabless substrate design house）<sup><a href="#r12">[12]</a></sup></td></tr>
+    <tr><th>上市狀態</th><td>未上市</td></tr>
+    <tr><th>營收／獲利</th><td>未查到公開資料（公司未上市，無須公開財報）</td></tr>
+    <tr><th>員工數</th><td>22 人（2025/2/2）<span class="tag third">第三方資料庫</span><span class="tag one">單一來源</span><sup><a href="#r15">[15]</a></sup></td></tr>
+    <tr><th>專利</th><td>14 件申請<span class="tag third">第三方資料庫</span><sup><a href="#r17">[17]</a></sup>；美國專利資料庫可查到獲准日期 2025/4/29、2025/6/17、2026/3/3 的核准專利<sup><a href="#r18">[18]</a><a href="#r19">[19]</a></sup></td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="s2">
+  <h2><span class="no">2</span>Smart Substrate 技術<span class="lhs">（來源：公司官網、Siemens 新聞稿與案例）</span></h2>
+  <p>官網說明：Smart Substrate™ 可整合來自不同廠商的晶片（運算、I/O、資安、HBM），讓基板本身成為系統；不使用中介層（interposer）<sup><a href="#r1">[1]</a></sup>。Siemens 案例另說明，Smart Substrate 提供晶片間（die-to-die）互連與高速 I/O，並可由單一電源供應不同電壓域<sup><a href="#r5">[5]</a></sup>。</p>
+  <div class="note">中介層（interposer）：夾在晶片與封裝基板之間的一層矽片，用來提供晶片之間的高密度連線。Chipletz 的做法是把這些連線功能做進基板，不另外加中介層<sup><a href="#r1">[1]</a></sup>。</div>
+
+  <h3>官網列出的三項訴求<sup><a href="#r1">[1]</a></sup></h3>
+  <div class="figs">
+    <div class="fig"><img src="https://static.wixstatic.com/media/3147d4_f13eb4501bbb4a398885079ec1c75210~mv2.gif" alt="晶片間互連示意動畫"><b>晶片間互連</b><span>提高晶片間頻寬，封裝內連線更密、更快</span><span class="cr">圖片來源：Chipletz 官網</span></div>
+    <div class="fig"><img src="https://static.wixstatic.com/media/3147d4_ad2b77fa59584dfdb5b693dc64c0b502~mv2.gif" alt="外部高速 IO 示意動畫"><b>對外高速 I/O</b><span>連接外部運算模組與周邊的 I/O 速度更快</span><span class="cr">圖片來源：Chipletz 官網</span></div>
+    <div class="fig"><img src="https://static.wixstatic.com/media/3147d4_9f36135c8f6b4f7d85bee2f69d91e9ca~mv2.gif" alt="電源完整性示意動畫"><b>電源</b><span>改善電源完整性與系統總功耗</span><span class="cr">圖片來源：Chipletz 官網</span></div>
+  </div>
+
+  <h3>Siemens 案例中的評估設計<sup><a href="#r5">[5]</a></sup></h3>
+  <p>Chipletz 以一顆大型 SoC 搭配 4 顆 HBM 的設計評估 Siemens 工具，去耦合電容整合在基板內。</p>
+  <div class="bar-row"><span>先前版本（矽中介層）</span><div class="bar-track"><div class="bar" style="width:100%;background:var(--ink3)"></div><span class="bar-val">16 層金屬層</span></div></div>
+  <div class="bar-row"><span>Smart Substrate</span><div class="bar-track"><div class="bar" style="width:56.25%;background:var(--cz)"></div><span class="bar-val">9 層金屬層</span></div></div>
+  <div class="tbl-wrap" style="margin-top:10px"><table><tbody>
+    <tr><th>封裝尺寸</th><td>50 mm × 65 mm（來源原文為 around）<sup><a href="#r5">[5]</a></sup></td></tr>
+    <tr><th>連線</th><td>逾 8,000 條網路（nets）、約 120 萬個導通孔（來源原文為 around）<sup><a href="#r5">[5]</a></sup></td></tr>
+    <tr><th>腳位</th><td>逾 180,000 個元件腳位；BGA 共 2,800 顆錫球<sup><a href="#r5">[5]</a></sup></td></tr>
+    <tr><th>重複使用電路</th><td>逾 150 組<sup><a href="#r5">[5]</a></sup></td></tr>
+  </tbody></table></div>
+
+  <h3>設計工具</h3>
+  <p>2023/1/12，Siemens 宣布 Chipletz 選用其 EDA 工具開發 Smart Substrate，包括 Xpedition Substrate Integrator、Xpedition Package Designer、HyperLynx 與 Calibre 3DSTACK<sup><a href="#r4">[4]</a></sup>。Siemens 案例寫明，Chipletz 下一步重點是熱及熱造成的機械應力<sup><a href="#r5">[5]</a></sup>。</p>
+  <p>2026/2，Chipletz 在 DesignCon 2026 發表晶片間高速介面論文（Enabling High-Speed Die-to-Die Interfaces），論文與簡報可在官網下載<sup><a href="#r20">[20]</a></sup>。</p>
+</section>
+
+<section id="s3">
+  <h2><span class="no">3</span>股東與募資</h2>
+
+  <h3>日月光持股變化<span class="lhs">（日月光合併財報，一手資料）</span></h3>
+  <div class="chart">
+    <svg viewBox="0 0 720 260" role="img" aria-label="日月光持有 Chipletz 股權比例變化">
+      <g font-size="12" fill="var(--ink3)">
+        <line x1="60" y1="30" x2="700" y2="30" stroke="var(--line)"/><text x="52" y="34" text-anchor="end">21%</text>
+        <line x1="60" y1="90" x2="700" y2="90" stroke="var(--line)"/><text x="52" y="94" text-anchor="end">20%</text>
+        <line x1="60" y1="150" x2="700" y2="150" stroke="var(--line)"/><text x="52" y="154" text-anchor="end">19%</text>
+        <line x1="60" y1="210" x2="700" y2="210" stroke="var(--line)"/><text x="52" y="214" text-anchor="end">18%</text>
+      </g>
+      <polyline fill="none" stroke="var(--ase)" stroke-width="3" points="90,40.8 250,40.8 340,102.6 430,124.2 520,165 610,165.6 680,165.6"/>
+      <g fill="var(--ase)">
+        <circle cx="90" cy="40.8" r="5"/><circle cx="250" cy="40.8" r="5"/><circle cx="340" cy="102.6" r="5"/><circle cx="430" cy="124.2" r="5"/><circle cx="520" cy="165" r="5"/><circle cx="610" cy="165.6" r="5"/><circle cx="680" cy="165.6" r="5"/>
+      </g>
+      <g font-size="12.5" fill="var(--ink)" font-weight="600" text-anchor="middle">
+        <text x="90" y="28">20.82%</text><text x="250" y="28">20.82%</text><text x="340" y="92">19.79%</text><text x="430" y="114">19.43%</text><text x="520" y="187">18.75%</text><text x="610" y="187">18.74%</text><text x="680" y="187">18.74%</text>
+      </g>
+      <g font-size="11.5" fill="var(--ink3)" text-anchor="middle">
+        <text x="90" y="245">2021/3/31</text><text x="250" y="245">2023/6/30</text><text x="340" y="245">2023/9/30</text><text x="430" y="245">2023/12/31</text><text x="520" y="245">2024/6/30</text><text x="610" y="245">2024/9/30</text><text x="680" y="230">2025/12/31</text>
+      </g>
+    </svg>
+    <div class="cap">來源：2021/3/31 <a href="#r7">[7]</a>；2023/6/30 <a href="#r9a">[8]</a>；2023/9/30 <a href="#r8">[9]</a>；2023/12/31、2024/6/30 <a href="#r9">[10]</a>；2024/9/30 <a href="#r10">[11]</a>；2025/12/31 <a href="#r12">[12]</a></div>
+  </div>
+  <div class="tbl-wrap"><table><tbody>
+    <tr><th>首次投資</th><td>2021/3，日月光子公司 ISE Labs 投資 800 萬美元，取得 20.82%<sup><a href="#r7">[7]</a></sup></td></tr>
+    <tr><th>持股下降原因</th><td>ISE Labs 認購新股的比例與原持股比例不同，以及 Chipletz 員工認股權行使（2024 年第三季）<sup><a href="#r8">[9]</a><a href="#r10">[11]</a></sup></td></tr>
+    <tr><th>累計原始投資</th><td>1,000 萬美元（2025/3/31）<sup><a href="#r13">[13]</a></sup></td></tr>
+    <tr><th>帳面價值</th><td>新台幣 2.55 億元（2024/12/31）；新台幣 1.92 億元（2025/12/31，折合 613 萬美元）<sup><a href="#r12">[12]</a></sup></td></tr>
+    <tr><th>關係</th><td>日月光財報將 Chipletz 列為關聯企業，理由是日月光參與 Chipletz 董事會、對重大決策具重大影響力<sup><a href="#r10">[11]</a></sup></td></tr>
+  </tbody></table></div>
+
+  <h3>其他股東</h3>
+  <div class="tbl-wrap"><table><tbody>
+    <tr><th>SKC（韓國）</th><td>2023/9/11 新聞稿：以策略投資人身分參與 Series B，取得約 12% 股權，最終比例待該輪募資結束確定；雙方同意不公開金額<sup><a href="#r3">[3]</a></sup>。韓媒同日報導相同內容<span class="tag media">媒體報導</span><sup><a href="#r14">[14]</a></sup></td></tr>
+    <tr><th>AMD</th><td>SKC 新聞稿寫明 AMD 與日月光為 Chipletz 主要股東<sup><a href="#r3">[3]</a></sup>；持股比例未查到公開資料</td></tr>
+    <tr><th>Kyocera Ventures、Applied Ventures、AMD Ventures</th><td>僅商業資料庫列為投資人<span class="tag third">第三方資料庫</span><sup><a href="#r15">[15]</a><a href="#r16">[16]</a></sup>，未查到公司或投資方公告</td></tr>
+  </tbody></table></div>
+
+  <h3>募資紀錄：各來源對照</h3>
+  <div class="tbl-wrap"><table>
+    <thead><tr><th>來源</th><th>輪次與日期</th><th>金額</th></tr></thead>
+    <tbody>
+      <tr><td>SKC 新聞稿<sup><a href="#r3">[3]</a></sup></td><td>Series B（2023/9/11 公告）</td><td>未公開</td></tr>
+      <tr><td>CB Insights<span class="tag third">第三方資料庫</span><sup><a href="#r26">[26]</a></sup></td><td>Series B：2023/9/11</td><td>未列</td></tr>
+      <tr><td>Caplight<span class="tag third">第三方資料庫</span><sup><a href="#r15">[15]</a></sup></td><td>Series B：2023/8/25</td><td>累計 2,325 萬美元</td></tr>
+      <tr><td>PitchBook<span class="tag third">第三方資料庫</span><sup><a href="#r16">[16]</a></sup></td><td>Series A：2023/9/11（900 萬美元）；Series B：2024/2/1；早期創投輪：2024/11/1</td><td>累計 3,220 萬美元</td></tr>
+    </tbody>
+  </table></div>
+  <span class="diff">各資料庫的輪次名稱、日期與累計金額不一致：SKC 稱 2023/9 為 Series B，PitchBook 標為 Series A；累計金額 Caplight 為 2,325 萬美元、PitchBook 為 3,220 萬美元。公司未公布募資總額。</span>
+</section>
+
+<section id="s4">
+  <h2><span class="no">4</span>經營團隊<span class="lhs">（來源：公司官網<sup><a href="#r2">[2]</a></sup>；照片來源：Chipletz 官網）</span></h2>
+  <div class="team">
+    <div class="person"><img src="https://static.wixstatic.com/media/b293c1_bc5293a5f24e48daa81c0b9590a1686f~mv2.jpg" alt="Bryan Black"><div><b>Bryan Black</b><span class="role">CEO、董事長、共同創辦人</span><p>官網：曾任 AMD Senior Fellow，主導多晶片模組與堆疊晶粒產品開發，包括首次在「Fiji」GPU 導入 HBM<sup><a href="#r2">[2]</a></sup>。</p><span class="diff">SKC 新聞稿寫他任職 Intel 及「AMS」逾 20 年<sup><a href="#r3">[3]</a></sup>，與官網不同</span></div></div>
+    <div class="person"><img src="https://static.wixstatic.com/media/b293c1_318e8366158440879ffbac52cfcd8d0e~mv2.jpg" alt="Jay Owen"><div><b>Jay Owen</b><span class="role">總裁</span><p>負責業務營運、市場定位與客戶關係；前一份工作為 AMD 在橡樹嶺與勞倫斯利佛摩國家實驗室百億億次運算（exascale）案的業務負責人<sup><a href="#r2">[2]</a></sup>。</p></div></div>
+    <div class="person"><img src="https://static.wixstatic.com/media/b293c1_d6113048e2cc41bba6066538c8b2da8f~mv2.jpg" alt="Michael Su"><div><b>Michael Su</b><span class="role">CTO、共同創辦人</span><p>負責研發、技術方向與產品開發；共同創辦 Chipletz 前在 AMD 任職 20 年，負責開發 AMD 幾乎所有封裝方案<sup><a href="#r2">[2]</a></sup>。</p></div></div>
+    <div class="person"><img src="https://static.wixstatic.com/media/b293c1_a26b33bc657e499899fa4e539f476080~mv2.jpg" alt="Michael Alfano"><div><b>Michael Alfano</b><span class="role">首席架構師、產品副總裁</span><p>負責可製造性與量產；曾任 AMD Fellow，負責 AMD 2.5D 繪圖與小晶片伺服器產品的製造可行性與執行<sup><a href="#r2">[2]</a></sup>。</p></div></div>
+    <div class="person"><img src="https://static.wixstatic.com/media/b293c1_3eaacfbbceb94ec9b9f4e5672440ad77~mv2.jpg" alt="Jeff Cain"><div><b>Jeff Cain</b><span class="role">工程副總裁</span><p>帶領設計工程團隊，負責基板與封裝的訊號及電源完整性；曾主持 AVX 企業研發團隊，更早在 Cisco 帶領交換器與路由器系統工程團隊<sup><a href="#r2">[2]</a></sup>。</p></div></div>
+    <div class="person"><img src="https://static.wixstatic.com/media/b293c1_8aa76fd6dd134dddaaa18760ae373357~mv2.jpg" alt="Matthew Janiga"><div><b>Matthew Janiga</b><span class="role">營運副總裁</span><p>負責製造流程、供應鏈與生產工程營運；具 25 年半導體技術與工程管理經驗<sup><a href="#r2">[2]</a></sup>。</p></div></div>
+  </div>
+  <p style="font-size:13px;color:var(--ink2);margin-top:12px">Bryan Black 以 Chipletz 董事長身分出席 Applied Materials 2025 年產業領袖圓桌會議<sup><a href="#r21">[21]</a></sup>。</p>
+</section>
+
+<section id="s5">
+  <h2><span class="no">5</span>時間軸：2016–2026<span class="lhs">（藍色＝Chipletz、綠色＝日月光、橘色＝SKC）</span></h2>
+  <ul class="tl">
+    <li><span class="d">2016</span><span class="t">在 AMD 內部以 CIC 形式成立<sup><a href="#r3">[3]</a></sup></span></li>
+    <li><span class="d">2021</span><span class="t">自 AMD 分拆，登記設立 Chipletz, Inc.<sup><a href="#r2">[2]</a><a href="#r3">[3]</a></sup></span></li>
+    <li class="a"><span class="d">2021/3</span><span class="t">日月光子公司 ISE Labs 投資 800 萬美元，持股 20.82%<sup><a href="#r7">[7]</a></sup></span></li>
+    <li><span class="d">2023/1/12</span><span class="t">Siemens 宣布 Chipletz 選用其 EDA 工具開發 Smart Substrate<sup><a href="#r4">[4]</a></sup></span></li>
+    <li class="s"><span class="d">2023/9/11</span><span class="t">SKC 公告參與 Series B，取得約 12% 股權<sup><a href="#r3">[3]</a></sup></span></li>
+    <li class="a"><span class="d">2023/9/30</span><span class="t">ISE Labs 認購新股，日月光持股降為 19.79%<sup><a href="#r8">[9]</a></sup></span></li>
+    <li class="a"><span class="d">2024/9/30</span><span class="t">員工認股權行使等因素，日月光持股降為 18.74%<sup><a href="#r10">[11]</a></sup></span></li>
+    <li><span class="d">2025/4/29、2025/6/17</span><span class="t">各取得一項美國專利<sup><a href="#r19">[19]</a></sup></span></li>
+    <li><span class="d">2026/2</span><span class="t">DesignCon 2026 發表晶片間高速介面論文<sup><a href="#r20">[20]</a></sup></span></li>
+    <li><span class="d">2026/3/3</span><span class="t">取得美國專利（申請日 2025/6/16）<sup><a href="#r18">[18]</a></sup></span></li>
+    <li><span class="d">2026/7/2</span><span class="t">專利申請公開（申請日 2026/2/24）<sup><a href="#r18">[18]</a></sup></span></li>
+  </ul>
+</section>
+
+<section id="s6">
+  <h2><span class="no">6</span>SKC／Absolics 玻璃基板相關資訊</h2>
+  <p>SKC 在 2023/9/11 投資新聞稿中說明：投資 Chipletz 著眼於與其高效能運算晶片玻璃基板事業的綜效；SKC 將結合旗下玻璃基板產能與 Chipletz 的封裝設計、架構技術及客戶網絡，並共同推動研發與因應美國《晶片與科學法案》<sup><a href="#r3">[3]</a></sup>。</p>
+  <div class="note">未查到 Chipletz 自行公布採用玻璃基板的資料。以下為 SKC 旗下玻璃基板公司 Absolics 的公開資訊，供對照。</div>
+  <div class="tbl-wrap"><table><tbody>
+    <tr><th>公司</th><td>Absolics 為 SKC 於 2021 年設立的玻璃基板公司，工廠位於美國喬治亞州 Covington<sup><a href="#r3">[3]</a></sup>；SKC 持股 70.05%（2026/9/4）<span class="tag media">媒體報導</span><sup><a href="#r27">[27]</a></sup></td></tr>
+    <tr><th>美國政府補助</th><td>美國商務部 CHIPS 先進封裝製造計畫（NAPMP）核定 Absolics 研發補助 1 億美元<sup><a href="#r23">[23]</a></sup>；另獲 CHIPS 法案生產補助 7,500 萬美元<span class="tag media">媒體報導</span><sup><a href="#r24">[24]</a></sup></td></tr>
+    <tr><th>量產進度</th><td>已產出量產樣品、進入客戶認證，報導指認證客戶包括 AMD 與 AWS，目標 2026 年底量產<span class="tag media">媒體報導</span><span class="tag one">單一來源</span><sup><a href="#r25">[25]</a></sup>；Absolics 未公布已通過認證的客戶</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="srcs">
+  <h2><span class="no">＃</span>資料來源</h2>
+  <ol class="src">
+    <li id="r1">Chipletz 官網首頁：<a href="https://www.chipletz.com/" target="_blank" rel="noopener">https://www.chipletz.com/</a></li>
+    <li id="r2">Chipletz 官網 Company 頁：<a href="https://www.chipletz.com/company" target="_blank" rel="noopener">https://www.chipletz.com/company</a></li>
+    <li id="r3">SKC 新聞稿（2023/9/11）：<a href="https://www.skc.kr/eng/Conmmunication/pr/newsDetail.do?seq=1555" target="_blank" rel="noopener">https://www.skc.kr/eng/Conmmunication/pr/newsDetail.do?seq=1555</a></li>
+    <li id="r4">Siemens 新聞稿（2023/1/12）：<a href="https://newsroom.sw.siemens.com/en-US/chipletz-smart-substrate-xpedition/" target="_blank" rel="noopener">https://newsroom.sw.siemens.com/en-US/chipletz-smart-substrate-xpedition/</a></li>
+    <li id="r5">Siemens 客戶案例：<a href="https://resources.sw.siemens.com/en-US/case-study-chipletz" target="_blank" rel="noopener">https://resources.sw.siemens.com/en-US/case-study-chipletz</a></li>
+    <li id="r6">Siemens 客戶案例（葡文頁，載有首批產品交付時程）：<a href="https://resources.sw.siemens.com/pt-BR/case-study-chipletz" target="_blank" rel="noopener">https://resources.sw.siemens.com/pt-BR/case-study-chipletz</a></li>
+    <li id="r7">日月光 2021 年第一季合併財報：<a href="https://media-aseholdco.todayir.com/20210629103307360451247_en.pdf" target="_blank" rel="noopener">https://media-aseholdco.todayir.com/20210629103307360451247_en.pdf</a></li>
+    <li id="r9a">日月光 2024 年第二季合併財報（含 2023/6/30 比較數）：<a href="https://media-aseholdco.todayir.com/20241118105437535009394_en.pdf" target="_blank" rel="noopener">https://media-aseholdco.todayir.com/20241118105437535009394_en.pdf</a></li>
+    <li id="r8">日月光 2023 年第三季合併財報：<a href="https://media-aseholdco.todayir.com/20240328173445717223975_en.pdf" target="_blank" rel="noopener">https://media-aseholdco.todayir.com/20240328173445717223975_en.pdf</a></li>
+    <li id="r9">日月光 2024 年第二季合併財報（2023/12/31、2024/6/30）：<a href="https://media-aseholdco.todayir.com/20241118105437535009394_en.pdf" target="_blank" rel="noopener">https://media-aseholdco.todayir.com/20241118105437535009394_en.pdf</a></li>
+    <li id="r10">日月光 2024 年第三季合併財報：<a href="https://media-aseholdco.todayir.com/20241118105437735009394_en.pdf" target="_blank" rel="noopener">https://media-aseholdco.todayir.com/20241118105437735009394_en.pdf</a></li>
+    <li id="r12">日月光 2025 年度 20-F 年報（StockTitan 轉載）：<a href="https://www.stocktitan.net/sec-filings/ASX/20-f-ase-technology-holding-co-ltd-files-annual-report-foreign-issuer-6a971c733d35.html" target="_blank" rel="noopener">https://www.stocktitan.net/sec-filings/ASX/20-f-ase-technology-holding-co-ltd-files-annual-report-foreign-issuer-6a971c733d35.html</a></li>
+    <li id="r13">日月光 2025 年第一季合併財報（被投資公司資訊）：<a href="https://media-aseholdco.todayir.com/20251110153634318550580_en.pdf" target="_blank" rel="noopener">https://media-aseholdco.todayir.com/20251110153634318550580_en.pdf</a></li>
+    <li id="r14">KED Global（2023/9/11）：<a href="https://www.kedglobal.com/newsView/ked202309110010" target="_blank" rel="noopener">https://www.kedglobal.com/newsView/ked202309110010</a></li>
+    <li id="r15">Caplight：<a href="https://www.caplight.com/company/chipletsemiconductors" target="_blank" rel="noopener">https://www.caplight.com/company/chipletsemiconductors</a></li>
+    <li id="r16">PitchBook：<a href="https://pitchbook.com/profiles/company/516037-06" target="_blank" rel="noopener">https://pitchbook.com/profiles/company/516037-06</a></li>
+    <li id="r17">CB Insights：<a href="https://www.cbinsights.com/company/chipletz" target="_blank" rel="noopener">https://www.cbinsights.com/company/chipletz</a></li>
+    <li id="r18">Justia 專利（發明人 Bryan Black）：<a href="https://patents.justia.com/inventor/bryan-black" target="_blank" rel="noopener">https://patents.justia.com/inventor/bryan-black</a></li>
+    <li id="r19">Justia 專利（權利人 Chipletz, Inc.）：<a href="https://patents.justia.com/assignee/chipletz-inc" target="_blank" rel="noopener">https://patents.justia.com/assignee/chipletz-inc</a></li>
+    <li id="r20">Chipletz 官網部落格（2026/3/6）：<a href="https://www.chipletz.com/post/chipletz-at-designcon-2026" target="_blank" rel="noopener">https://www.chipletz.com/post/chipletz-at-designcon-2026</a></li>
+    <li id="r21">Applied Materials 2025 Leaders Roundtable Report：<a href="https://www.appliedmaterials.com/content/dam/site/company/news/doc/newsroom/2025-leaders-roundtable-report.pdf.coredownload.inline.pdf" target="_blank" rel="noopener">https://www.appliedmaterials.com/content/dam/site/company/news/doc/newsroom/2025-leaders-roundtable-report.pdf.coredownload.inline.pdf</a></li>
+    <li id="r22">Chipletz LinkedIn：<a href="https://www.linkedin.com/company/chipletz" target="_blank" rel="noopener">https://www.linkedin.com/company/chipletz</a></li>
+    <li id="r23">美國 NIST CHIPS NAPMP 最終補助公告：<a href="https://www.nist.gov/node/1872091" target="_blank" rel="noopener">https://www.nist.gov/node/1872091</a></li>
+    <li id="r24">KED Global（2024/11/22）：<a href="https://www.kedglobal.com/korean-chipmakers/newsView/ked202411220005" target="_blank" rel="noopener">https://www.kedglobal.com/korean-chipmakers/newsView/ked202411220005</a></li>
+    <li id="r25">Tom's Hardware，玻璃基板發展藍圖：<a href="https://www.tomshardware.com/uk/tech-industry/manufacturing/glass-substrate-roadmap-examined" target="_blank" rel="noopener">https://www.tomshardware.com/uk/tech-industry/manufacturing/glass-substrate-roadmap-examined</a></li>
+    <li id="r26">CB Insights 募資頁：<a href="https://www.cbinsights.com/company/chipletz/financials" target="_blank" rel="noopener">https://www.cbinsights.com/company/chipletz/financials</a></li>
+    <li id="r27">電子新聞（etnews，2026/9/4）：<a href="https://www.etnews.com/20260904000339" target="_blank" rel="noopener">https://www.etnews.com/20260904000339</a></li>
+  </ol>
+</section>
+
+</div>
+</body>
+</html>
