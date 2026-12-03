@@ -1,11 +1,8 @@
-<!doctype html>
-<html lang="zh-Hant-TW">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chipletz, Inc. 公司概況</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Chipletz 公司概況</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
 <style>
 :root{
   --bg:#efebe3; --card:#fbf9f5; --ink:#1f1d1a; --ink2:#55514a; --ink3:#8a847a;
@@ -35,12 +32,6 @@ h2{font-size:19px;margin:0 0 14px;display:flex;align-items:center;gap:10px}
 h2 .no{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--card);font-size:13px;align-items:center;justify-content:center;flex:none}
 h3{font-size:15.5px;margin:20px 0 8px}
 .lhs{font-size:13px;color:var(--ink3);font-weight:400}
-.timeline-key{display:inline-flex;align-items:center;gap:10px}
-.timeline-key .key-item{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
-.timeline-key .dot{display:inline-block;width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 2px var(--card);flex:none}
-.timeline-key .dot.cz{background:var(--cz)}
-.timeline-key .dot.ase{background:var(--ase)}
-.timeline-key .dot.skc{background:var(--skc)}
 section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-top:18px}
 p{margin:6px 0}
 a{color:var(--cz)}
@@ -53,10 +44,9 @@ sup a{color:var(--ink3);text-decoration:none;font-size:11px;margin-left:1px}
 .asof{margin-left:auto;color:var(--ink3)}
 .note{font-size:13px;color:var(--ink2);background:var(--soft);border-left:3px solid var(--accent);padding:8px 12px;border-radius:0 8px 8px 0;margin:10px 0}
 .diff{font-size:13px;color:var(--warn);background:var(--warn-soft);padding:6px 10px;border-radius:8px;margin:6px 0;display:block}
-nav.toc{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px 10px;font-size:14px}
-nav.toc a{display:inline-flex;align-items:center;min-height:32px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink2);text-decoration:none;box-shadow:0 1px 2px rgba(31,29,26,.06);transition:color .18s ease,background-color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
-nav.toc a:hover{color:var(--cz);background:var(--cz-soft);border-color:var(--cz);box-shadow:0 3px 8px rgba(31,95,168,.14);transform:translateY(-1px)}
-nav.toc a:focus-visible{outline:3px solid color-mix(in srgb, var(--cz) 35%, transparent);outline-offset:2px}
+nav.toc{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px}
+nav.toc a{color:var(--ink2);text-decoration:none;border-bottom:1px solid var(--line)}
+nav.toc a:hover{color:var(--ink)}
 /* conclusions */
 .concl{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .cc{border-radius:12px;padding:16px;background:var(--soft);border-top:4px solid var(--cz)}
@@ -106,418 +96,314 @@ ol.src{font-size:13px;color:var(--ink2);padding-left:26px;margin:0}
 ol.src li{margin:4px 0;word-break:break-all}
 .hdlogo{height:34px;width:auto;background:#1f2a44;padding:6px 10px;border-radius:8px;margin-bottom:8px}
 
-/* Holders and financial charts */
-.report-chart{background:var(--soft);border-radius:12px;padding:12px 14px;margin:12px 0 16px}
-.report-chart h4{margin:4px 0 2px;font-size:15px}
-.report-chart h4 small{font-size:12px;color:var(--ink2);font-weight:400;margin-left:8px}
-.report-chart .cap,.chart-note{color:var(--ink2);font-size:12.5px}
-.scroll-hint{display:none;color:var(--ink2);font-size:12px}
-.chart-scroll{overflow-x:auto}
-.chart-scroll:focus-visible,.tbl-wrap:focus-visible{outline:2px solid var(--cz);outline-offset:2px}
-.ownership-plot svg{min-width:680px}
-.finance-plot svg{min-width:520px}
-.finance-plot h4{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
-.series-ase{color:var(--ase)}
-.series-skc{color:var(--skc)}
-.series-assets{color:var(--cz)}
-.plot-key{font-weight:700}
-.plot-key::before{content:"";display:inline-block;width:12px;height:3px;margin-right:6px;vertical-align:middle;background:currentColor}
-.plot-legend{margin:0 0 2px}
-.plot-line{fill:none;stroke:currentColor;stroke-width:3;stroke-linejoin:round}
-.report-chart circle{fill:currentColor}
-.plot-grid{stroke:var(--line)}
-.plot-zero{stroke:var(--ink2);stroke-width:1.5}
-.plot-label{fill:var(--ink);font-size:14px;font-weight:700;text-anchor:middle}
-.plot-tick,.plot-date{fill:var(--ink2);font-size:13px}
-.plot-tick{text-anchor:end}
-.plot-date{text-anchor:middle}
-.ownership-table{min-width:730px}
-.ownership-table caption{text-align:left;font-weight:700;padding:2px 0 8px}
-.ownership-table tbody th{width:auto;white-space:normal}
-.ownership-table td{white-space:nowrap}
-.ownership-table thead th[scope="colgroup"]{text-align:center}
-.ownership-table thead th[scope="colgroup"]:nth-child(2){color:var(--ase);background:var(--ase-soft)}
-.ownership-table thead th[scope="colgroup"]:nth-child(3){color:var(--skc);background:var(--skc-soft)}
-.ownership-table th[scope="row"] sup{white-space:nowrap}
-.ownership-table small{white-space:nowrap;color:var(--ink2)}
+/* 財務與募資時序（上傳檔整併） */
+.dsec h3{margin-top:22px}
+.dintro{font-size:14.5px;background:var(--soft);border-radius:10px;padding:10px 14px}
+sup.dc a{color:var(--ink3);text-decoration:none;font-size:11px}
+sup.dc{color:var(--ink3);font-size:11px}
+.dtl{display:grid;grid-template-columns:120px 1fr 1fr;border-top:1px solid var(--line)}
+.dtl>div{padding:10px 10px;border-bottom:1px solid var(--line);font-size:14px}
+.dtl .h{background:var(--soft);font-weight:600;color:var(--ink2)}
+.dtl .t{font-weight:700;position:relative;padding-left:22px}
+.dtl .t::before{content:"";position:absolute;left:6px;top:15px;width:9px;height:9px;border-radius:50%;background:var(--cz)}
+.dtl .fin{background:color-mix(in srgb,var(--cz-soft) 45%,transparent)}
+.dtl .neg{color:#b42318;font-weight:700}
+.dsum{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.dsum div{background:var(--soft);border-radius:12px;padding:14px;border-top:4px solid var(--accent);font-size:14px;color:var(--ink2)}
+.dsum b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:6px}
+.dcharts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:8px 0 4px}
+.dcharts .chart{background:var(--soft);border-radius:12px;padding:10px 12px}
+.dcharts h4{margin:2px 0 6px;font-size:14px}
+ol.dref{font-size:13px;color:var(--ink2);padding-left:26px}
+ol.dref li{margin:4px 0}
+@media (max-width:760px){.dtl{grid-template-columns:1fr}.dtl .h{display:none}.dsum,.dcharts{grid-template-columns:1fr}}
 
-@media (max-width:780px){.scroll-hint{display:block}}
 @media (max-width:760px){.concl,.team,.figs{grid-template-columns:1fr}.bar-row{grid-template-columns:1fr}.asof{margin-left:0}}
-</style>
-</head>
-<body>
-<div class="wrap">
 
+/* 本輪標記 */
+ins.n,.nb{background:#dff5e3;text-decoration:none;color:inherit}
+.nb{border-left:4px solid #1f8f4e;padding:8px 12px;border-radius:0 8px 8px 0;margin:10px 0;display:block}
+del.n,.ndel{background:#fde4e4;color:#a32020;text-decoration:line-through}
+.ndel td,.ndel th,.ndel *{text-decoration:line-through;color:#a32020}
+div.ndel{border-left:4px solid #c62828;padding:8px 12px;border-radius:0 8px 8px 0;margin:10px 0}
+.nbadge{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px;color:#fff}
+.disc{display:inline-flex;align-items:center;gap:8px;margin:12px 0 2px;background:#fff1d6;color:#8a5a00;border:1px solid #f0c46b;border-radius:8px;padding:5px 12px;font-size:13.5px;font-weight:700}
+.disc::before{content:"!";display:inline-flex;width:18px;height:18px;border-radius:50%;background:#d48a00;color:#fff;font-size:12px;justify-content:center;align-items:center}
+.disc span{font-weight:400;color:#8a5a00;font-size:12.5px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .disc{background:#3a2c0f;color:#f0c46b;border-color:#6b5420}:root:not([data-theme="light"]) .disc span{color:#e0b860}}
+.lab{display:inline-block;font-size:11.5px;font-weight:700;border-radius:5px;padding:0 6px;margin-right:6px;background:var(--soft);color:var(--ink2);border:1px solid var(--line)}
+.lab.dk{background:#e8eef9;color:#2f5fb3;border-color:#c9d7f2}
+.alt{display:block;font-size:12.5px;color:var(--ink3);margin-top:4px}
+.tl li.fut::before{background:var(--card);border:2px dashed var(--cz);width:8px;height:8px}
+.tl li.futh{font-size:12.5px;color:var(--ink3);font-weight:700;padding-left:0;margin-left:-8px}
+.tl li.futh::before{display:none}
+/* 示意標記 */
+.mk{position:sticky;top:0;z-index:9;background:#1f2a44;color:#fff;font-size:13px;padding:8px 14px;border-radius:10px;margin-bottom:12px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.mk b{font-size:14px}
+.mk span{display:inline-flex;align-items:center;gap:5px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px}
+ins.a,.addb{background:#dff5e3;text-decoration:none;color:inherit}
+.addb{border-left:4px solid #1f8f4e;padding:8px 12px;border-radius:0 8px 8px 0;margin:10px 0}
+del.x,.delb{background:#fde4e4;color:#a32020;text-decoration:line-through}
+.delb{border-left:4px solid #c62828;padding:8px 12px;border-radius:0 8px 8px 0;margin:10px 0}
+.delb *{text-decoration:line-through}
+.badge{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+.b-add{background:#1f8f4e;color:#fff}.b-del{background:#c62828;color:#fff}.b-mv{background:#2f5fb3;color:#fff}.b-keep{background:#6b6b6b;color:#fff}.b-ed{background:#b7791f;color:#fff}
+.mvnote{font-size:12.5px;color:#2f5fb3;margin:-6px 0 10px}
+.deck{background:#e8eef9;color:#2f5fb3}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) ins.a,:root:not([data-theme="light"]) .addb{background:#173322}:root:not([data-theme="light"]) del.x,:root:not([data-theme="light"]) .delb{background:#3a1717;color:#f19999}:root:not([data-theme="light"]) .deck{background:#1b2a3d;color:#8fb4f0}}
+/* 目錄（比照 Uber 報告分欄目錄） */
+.toc{display:block!important;margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 20px}
+.toc-h{font-weight:700;font-size:15px;margin-bottom:8px}
+.toc-cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px}
+.toc-sub{font-size:12px;font-weight:700;color:var(--ink3);letter-spacing:1px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.toc-col a{display:flex;align-items:baseline;gap:10px;border-bottom:1px dashed var(--line);padding:6px 0;font-size:14px;color:var(--ink);text-decoration:none}
+.toc-col a b{min-width:18px;color:var(--accent);font:700 14px/1.4 Georgia,serif}
+.toc-col a:hover span{color:var(--accent)}
+.kv{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:10px 0}
+.kv div{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:13px;color:var(--ink2)}
+.kv b{display:block;font-size:20px;color:var(--ink)}
+.road{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:10px 0}
+.road div{background:var(--soft);border-radius:10px;padding:10px;font-size:13px;border-top:4px solid var(--cz)}
+.road div:first-child{border-top-color:var(--ink3)}
+.road b{display:block;font-size:14.5px}
+.road .m{color:#c62828;font-weight:700;display:block;margin-top:4px}
+.road .v{font-size:18px;font-weight:700;color:var(--cz);display:block;margin-top:6px}
+.chart4 svg{width:100%;height:auto;display:block}
+.panel{background:var(--soft);border-radius:12px;padding:10px 14px;margin:10px 0}
+.panel h4{margin:2px 0 0;font-size:15px}.panel h4 small{color:var(--ink3);font-weight:400;margin-left:10px}
+.fn{font-size:12.5px;color:var(--ink2);margin:4px 0}
+@media (max-width:760px){.toc-cols,.kv,.road{grid-template-columns:1fr}}
+
+.srcline{font-size:12px;color:var(--ink3);margin:10px 0 4px;padding-top:7px;border-top:1px dashed var(--line);line-height:1.8}
+.srcline b{font-weight:600;color:var(--ink2);margin-right:4px}
+.srcline a{color:var(--ink3);text-decoration:underline;text-decoration-color:var(--line)}
+.flag{margin-top:8px;font-size:12.5px;background:var(--warn-soft);border-radius:8px;padding:6px 10px;color:var(--ink2)}
+.flag .fh{display:block;font-weight:700;color:var(--warn);margin-bottom:2px}
+.flag .r{display:block}.flag .r i{font-style:normal;font-weight:600;color:var(--ink);margin-right:6px}
+.grp{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 28px}
+.grp h4{margin:0 0 4px;font-size:13.5px;color:var(--ink2)}
+@media (max-width:760px){.grp{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
 <header>
-  <img class="hdlogo" src="https://static.wixstatic.com/media/763e6e_878a72b2325342658032cae1c4f18150~mv2.png" alt="Chipletz 標誌">
-  <h1>Chipletz, Inc. 公司概況</h1>
-  <div class="lhs">美國先進封裝基板設計公司｜官網 <a href="https://www.chipletz.com/" target="_blank" rel="noopener">chipletz.com</a></div>
-  <div class="legend">
-    <span><span class="tag media">媒體報導</span> 來源為媒體報導，公司未正式公告</span>
-    <span><span class="tag third">第三方資料庫</span> 來源為商業資料庫，非公司或股東公告</span>
-    <span><span class="tag one">單一來源</span> 目前僅有單一來源，可點選編號查閱原文</span>
-    <span class="asof">資料查核至 2026/11/30</span>
-  </div>
-  <nav class="toc" aria-label="目錄">
-    <a href="#s0">★ 結論</a>
-    <a href="#s1">1 公司基本資料</a>
-    <a href="#s4">2 經營團隊</a>
-    <a href="#s5">3 時間軸</a>
-    <a href="#s2">4 Smart Substrate 技術</a>
-    <a href="#s3">5 股東、募資與財務</a>
-    <a href="#s6">6 SKC／Absolics 玻璃基板相關資訊</a>
-    <a href="#srcs">＃ 資料來源</a>
-  </nav>
-</header>
-
-<section id="s0">
-  <h2><span class="no">★</span>結論</h2>
-  <div class="concl">
-    <div class="cc">
-      <b>公司與產品</b>
-      <ul>
-        <li>2016 年在 AMD 內部以公司內創業（CIC）成立，2021 年分拆<sup><a href="#r3">[3]</a></sup></li>
-        <li>自稱「無晶圓廠基板供應商」（fabless substrate vendor），產品為 Smart Substrate™，官網說明可取代矽中介層（interposer）<sup><a href="#r1">[1]</a><a href="#r5">[5]</a></sup></li>
-        <li>未上市，總部在美國德州 Bee Cave<sup><a href="#r1">[1]</a></sup></li>
-      </ul>
-    </div>
-    <div class="cc a">
-      <b>主要股東</b>
-      <ul>
-        <li>日月光：18.74%（2026/9/30）<sup><a href="#ase26">[35]</a></sup></li>
-        <li>SKC：13.10%（2026/9/30）<sup><a href="#skc26q3">[41]</a></sup></li>
-        <li>AMD：SKC 新聞稿列為股東，持股比例未公開<sup><a href="#r3">[3]</a></sup></li>
-      </ul>
-    </div>
-    <div class="cc s">
-      <b>營運現況</b>
-      <ul>
-        <li>近期營收、客戶名單與量產出貨：未查到公開資料</li>
-        <li>首批產品交付時程：Siemens 案例寫 2024 年初<sup><a href="#r6">[6]</a></sup>；LinkedIn 寫 2023 年初<sup><a href="#r22">[21]</a></sup></li>
-        <li>近期公開活動：2026/2 DesignCon 2026 發表論文<sup><a href="#r20">[19]</a></sup>；2026/3/3 取得美國專利<sup><a href="#r18">[17]</a></sup></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="s1">
-  <h2><span class="no">1</span>公司基本資料</h2>
-  <div class="tbl-wrap"><table><tbody>
-    <tr><th>公司全名</th><td>Chipletz, Inc.<sup><a href="#r1">[1]</a></sup></td></tr>
-    <tr><th>成立</th><td>2016 年於 AMD 內部以 CIC 形式成立，2021 年分拆<sup><a href="#r3">[3]</a></sup>；官網寫 2021 年登記設立（incorporated in 2021）<sup><a href="#r2">[2]</a></sup></td></tr>
-    <tr><th>總部</th><td>13301 Galleria Circle Suite B-250, Bee Cave, TX 78738, USA<sup><a href="#r1">[1]</a></sup></td></tr>
-    <tr><th>業務定位</th><td>官網：提供 Smart Substrate™ 先進封裝產品<sup><a href="#r2">[2]</a></sup>。CEO 在 Siemens 案例中自稱「無晶圓廠基板供應商及小晶片整合商」（fabless substrate vendor and chiplet integrator）<sup><a href="#r5">[5]</a></sup>；日月光財報列為「無晶圓廠基板設計公司」（fabless substrate design house）<sup><a href="#r12">[11]</a></sup></td></tr>
-    <tr><th>上市狀態</th><td>未上市</td></tr>
-    <tr><th>公開財務資料</th><td>Chipletz 未公開完整財報，股東財報披露的數字見<a href="#s3f">各期財務揭露</a></td></tr>
-    <tr><th>員工數</th><td>22 人（2025/2/2）<span class="tag third">第三方資料庫</span><span class="tag one">單一來源</span><sup><a href="#r15">[14]</a></sup></td></tr>
-    <tr><th>專利</th><td>14 件申請<span class="tag third">第三方資料庫</span><sup><a href="#r17">[16]</a></sup>；美國專利資料庫可查到獲准日期 2025/4/29、2025/6/17、2026/3/3 的核准專利<sup><a href="#r18">[17]</a><a href="#r19">[18]</a></sup></td></tr>
-  </tbody></table></div>
-</section>
-
-<section id="s4">
-  <h2><span class="no">2</span>經營團隊<span class="lhs">（來源：公司官網<sup><a href="#r2">[2]</a></sup>；照片來源：Chipletz 官網）</span></h2>
-  <div class="team">
-    <div class="person"><img src="https://static.wixstatic.com/media/b293c1_bc5293a5f24e48daa81c0b9590a1686f~mv2.jpg" alt="Bryan Black"><div><b>Bryan Black</b><span class="role">CEO、董事長、共同創辦人</span><p>官網：曾任 AMD Senior Fellow，主導多晶片模組與堆疊晶粒產品開發，包括首次在「Fiji」GPU 導入 HBM<sup><a href="#r2">[2]</a></sup>。</p><span class="diff">SKC 新聞稿寫他任職 Intel 及「AMS」逾 20 年<sup><a href="#r3">[3]</a></sup>，與官網不同</span></div></div>
-    <div class="person"><img src="https://static.wixstatic.com/media/b293c1_318e8366158440879ffbac52cfcd8d0e~mv2.jpg" alt="Jay Owen"><div><b>Jay Owen</b><span class="role">總裁</span><p>負責業務營運、市場定位與客戶關係；前一份工作為 AMD 在橡樹嶺與勞倫斯利佛摩國家實驗室百億億次運算（exascale）案的業務負責人<sup><a href="#r2">[2]</a></sup>。</p></div></div>
-    <div class="person"><img src="https://static.wixstatic.com/media/b293c1_d6113048e2cc41bba6066538c8b2da8f~mv2.jpg" alt="Michael Su"><div><b>Michael Su</b><span class="role">CTO、共同創辦人</span><p>負責研發、技術方向與產品開發；共同創辦 Chipletz 前在 AMD 任職 20 年，負責開發 AMD 幾乎所有封裝方案<sup><a href="#r2">[2]</a></sup>。</p></div></div>
-    <div class="person"><img src="https://static.wixstatic.com/media/b293c1_a26b33bc657e499899fa4e539f476080~mv2.jpg" alt="Michael Alfano"><div><b>Michael Alfano</b><span class="role">首席架構師、產品副總裁</span><p>負責可製造性與量產；曾任 AMD Fellow，負責 AMD 2.5D 繪圖與小晶片伺服器產品的製造可行性與執行<sup><a href="#r2">[2]</a></sup>。</p></div></div>
-    <div class="person"><img src="https://static.wixstatic.com/media/b293c1_3eaacfbbceb94ec9b9f4e5672440ad77~mv2.jpg" alt="Jeff Cain"><div><b>Jeff Cain</b><span class="role">工程副總裁</span><p>帶領設計工程團隊，負責基板與封裝的訊號及電源完整性；曾主持 AVX 企業研發團隊，更早在 Cisco 帶領交換器與路由器系統工程團隊<sup><a href="#r2">[2]</a></sup>。</p></div></div>
-    <div class="person"><img src="https://static.wixstatic.com/media/b293c1_8aa76fd6dd134dddaaa18760ae373357~mv2.jpg" alt="Matthew Janiga"><div><b>Matthew Janiga</b><span class="role">營運副總裁</span><p>負責製造流程、供應鏈與生產工程營運；具 25 年半導體技術與工程管理經驗<sup><a href="#r2">[2]</a></sup>。</p></div></div>
-  </div>
-  <p style="font-size:13px;color:var(--ink2);margin-top:12px">Bryan Black 以 Chipletz 董事長身分出席 Applied Materials 2025 年產業領袖圓桌會議<sup><a href="#r21">[20]</a></sup>。</p>
-</section>
-
-<section id="s5">
-  <h2><span class="no">3</span>時間軸：2016–2026<span class="lhs timeline-key" aria-label="Chipletz、日月光、SKC 的時間軸標記"><span class="key-item"><span class="dot cz" aria-hidden="true"></span><span>Chipletz</span></span><span class="key-item"><span class="dot ase" aria-hidden="true"></span><span>日月光</span></span><span class="key-item"><span class="dot skc" aria-hidden="true"></span><span>SKC</span></span></span></h2>
-  <ul class="tl">
-    <li><span class="d">2016</span><span class="t">在 AMD 內部以 CIC 形式成立<sup><a href="#r3">[3]</a></sup></span></li>
-    <li><span class="d">2021</span><span class="t">自 AMD 分拆，登記設立 Chipletz, Inc.<sup><a href="#r2">[2]</a><a href="#r3">[3]</a></sup></span></li>
-    <li class="a"><span class="d">2021/3</span><span class="t">日月光子公司 ISE Labs 投資 800 萬美元，持股 20.82%<sup><a href="#r7">[7]</a></sup></span></li>
-    <li><span class="d">2023/1/12</span><span class="t">Siemens 宣布 Chipletz 選用其 EDA 工具開發 Smart Substrate<sup><a href="#r4">[4]</a></sup></span></li>
-    <li class="a"><span class="d">2023/6/30</span><span class="t">日月光持股維持 20.82%<sup><a href="#r9">[9]</a></sup></span></li>
-    <li class="s"><span class="d">2023/9/11</span><span class="t">SKC 公告參與 Series B，取得約 12% 股權<sup><a href="#r3">[3]</a></sup></span></li>
-    <li class="a"><span class="d">2023/9/30</span><span class="t">ISE Labs 認購新股，日月光持股降為 19.79%<sup><a href="#r8">[8]</a></sup></span></li>
-    <li class="a"><span class="d">2024/6/30</span><span class="t">日月光持股為 18.75%<sup><a href="#r9">[9]</a></sup></span></li>
-    <li class="a"><span class="d">2024/9/30</span><span class="t">員工認股權行使等因素，日月光持股降為 18.74%<sup><a href="#r10">[10]</a></sup></span></li>
-    <li><span class="d">2025/4/29、2025/6/17</span><span class="t">各取得一項美國專利<sup><a href="#r19">[18]</a></sup></span></li>
-    <li><span class="d">2026/2</span><span class="t">DesignCon 2026 發表晶片間高速介面論文<sup><a href="#r20">[19]</a></sup></span></li>
-    <li><span class="d">2026/3/3</span><span class="t">取得美國專利（申請日 2025/6/16）<sup><a href="#r18">[17]</a></sup></span></li>
-    <li><span class="d">2026/7/2</span><span class="t">專利申請公開（申請日 2026/2/24）<sup><a href="#r18">[17]</a></sup></span></li>
-  </ul>
-</section>
-
-<section id="s2">
-  <h2><span class="no">4</span>Smart Substrate 技術<span class="lhs">（來源：公司官網、Siemens 新聞稿與案例）</span></h2>
-  <p>官網說明：Smart Substrate™ 可整合來自不同廠商的晶片（運算、I/O、資安、HBM），讓基板本身成為系統；不使用中介層（interposer）<sup><a href="#r1">[1]</a></sup>。Siemens 案例另說明，Smart Substrate 提供晶片間（die-to-die）互連與高速 I/O，並可由單一電源供應不同電壓域<sup><a href="#r5">[5]</a></sup>。</p>
-  <div class="note">中介層（interposer）：夾在晶片與封裝基板之間的一層矽片，用來提供晶片之間的高密度連線。Chipletz 的做法是把這些連線功能做進基板，不另外加中介層<sup><a href="#r1">[1]</a></sup>。</div>
-
-  <h3>官網列出的三項訴求<sup><a href="#r1">[1]</a></sup></h3>
-  <div class="figs">
-    <div class="fig"><img src="https://static.wixstatic.com/media/3147d4_f13eb4501bbb4a398885079ec1c75210~mv2.gif" alt="晶片間互連示意動畫"><b>晶片間互連</b><span>提高晶片間頻寬，封裝內連線更密、更快</span><span class="cr">圖片來源：Chipletz 官網</span></div>
-    <div class="fig"><img src="https://static.wixstatic.com/media/3147d4_ad2b77fa59584dfdb5b693dc64c0b502~mv2.gif" alt="外部高速 IO 示意動畫"><b>對外高速 I/O</b><span>連接外部運算模組與周邊的 I/O 速度更快</span><span class="cr">圖片來源：Chipletz 官網</span></div>
-    <div class="fig"><img src="https://static.wixstatic.com/media/3147d4_9f36135c8f6b4f7d85bee2f69d91e9ca~mv2.gif" alt="電源完整性示意動畫"><b>電源</b><span>改善電源完整性與系統總功耗</span><span class="cr">圖片來源：Chipletz 官網</span></div>
-  </div>
-
-  <h3>Siemens 案例中的評估設計<sup><a href="#r5">[5]</a></sup></h3>
-  <p>Chipletz 以一顆大型 SoC 搭配 4 顆 HBM 的設計評估 Siemens 工具，去耦合電容整合在基板內。</p>
-  <div class="bar-row"><span>先前版本（矽中介層）</span><div class="bar-track"><div class="bar" style="width:100%;background:var(--ink3)"></div><span class="bar-val">16 層金屬層</span></div></div>
-  <div class="bar-row"><span>Smart Substrate</span><div class="bar-track"><div class="bar" style="width:56.25%;background:var(--cz)"></div><span class="bar-val">9 層金屬層</span></div></div>
-  <div class="tbl-wrap" style="margin-top:10px"><table><tbody>
-    <tr><th>封裝尺寸</th><td>約 50 mm × 65 mm<sup><a href="#r5">[5]</a></sup></td></tr>
-    <tr><th>連線</th><td>逾 8,000 條網路（nets）、約 120 萬個導通孔<sup><a href="#r5">[5]</a></sup></td></tr>
-    <tr><th>腳位</th><td>逾 180,000 個元件腳位；BGA 共 2,800 顆錫球<sup><a href="#r5">[5]</a></sup></td></tr>
-    <tr><th>重複使用電路</th><td>逾 150 組<sup><a href="#r5">[5]</a></sup></td></tr>
-  </tbody></table></div>
-
-  <h3>設計工具</h3>
-  <p>2023/1/12，Siemens 宣布 Chipletz 選用其 EDA 工具開發 Smart Substrate，包括 Xpedition Substrate Integrator、Xpedition Package Designer、HyperLynx 與 Calibre 3DSTACK<sup><a href="#r4">[4]</a></sup>。Siemens 案例寫明，Chipletz 下一步重點是熱及熱造成的機械應力<sup><a href="#r5">[5]</a></sup>。</p>
-  <p>2026/2，Chipletz 在 DesignCon 2026 發表晶片間高速介面論文（Enabling High-Speed Die-to-Die Interfaces），論文與簡報可在官網下載<sup><a href="#r20">[19]</a></sup>。</p>
-</section>
-
-<section id="s3">
-  <h2><span class="no">5</span>股東、募資與財務</h2>
-  <p class="note">截至 2026 年 11 月 30 日，Chipletz 的完整財報未見公開。以下根據日月光投控與 SKC 的財報附註彙整。</p>
-  <h3>日月光與 SKC 持股變化</h3>
-  <p>截至 2026 年 9 月底，日月光透過 ISE Labs 累計投入 1,000 萬美元，持有 3,625,760 股，占 18.74%；SKC 累計投入約 1,568 萬美元，持股 13.10%。SKC 最近直接揭露的股數為 2026 年 6 月底的 2,535,496 股，第三季未見取得或處分。<sup><a href="#ase26">[35]</a><a href="#ase26shares">[36]</a><a href="#skc26q2">[40]</a><a href="#skc26q3">[41]</a><a href="#fxdaily">[45]</a></sup></p>
-  <figure class="chart report-chart">
-    <div class="legend plot-legend"><span class="plot-key series-ase">日月光</span><span class="plot-key series-skc">SKC</span></div>
-    <p class="scroll-hint">向右滑動查看後續時點。</p>
-    <div class="chart-scroll ownership-plot" tabindex="0" role="region" aria-label="持股比例圖，可水平捲動">
-      <svg viewBox="0 0 830 242" role="img" aria-labelledby="ownership-title ownership-desc">
-        <title id="ownership-title">日月光與 SKC 持股變化</title>
-        <desc id="ownership-desc">七個揭露時點。日月光由 20.82% 降至 18.74%；SKC 於 2023 年入股，至 2026 年 9 月底持股 13.10%。完整數值與揭露口徑見下表。</desc>
-          <line class="plot-zero" x1="52" x2="814" y1="200" y2="200"/><text class="plot-tick" x="44" y="204">0%</text>
-          <line class="plot-grid" x1="52" x2="814" y1="160" y2="160"/><text class="plot-tick" x="44" y="164">5%</text>
-          <line class="plot-grid" x1="52" x2="814" y1="120" y2="120"/><text class="plot-tick" x="44" y="124">10%</text>
-          <line class="plot-grid" x1="52" x2="814" y1="80" y2="80"/><text class="plot-tick" x="44" y="84">15%</text>
-          <line class="plot-grid" x1="52" x2="814" y1="40" y2="40"/><text class="plot-tick" x="44" y="44">20%</text>
-        <g class="series-ase">
-          <polyline class="plot-line" points="100,33.44 212,33.44 324,44.56 436,50 548,50.08 660,50.08 772,50.08"/>
-          <circle cx="100" cy="33.44" r="4.5"/>
-          <circle cx="212" cy="33.44" r="4.5"/>
-          <circle cx="324" cy="44.56" r="4.5"/>
-          <circle cx="436" cy="50" r="4.5"/>
-          <circle cx="548" cy="50.08" r="4.5"/>
-          <circle cx="660" cy="50.08" r="4.5"/>
-          <circle cx="772" cy="50.08" r="4.5"/>
-        </g>
-        <g class="series-skc">
-          <polyline class="plot-line" points="100,200 212,200 324,93.6 436,93.6 548,95.2 660,95.2 772,95.2"/>
-          <circle cx="100" cy="200" r="4.5"/>
-          <circle cx="212" cy="200" r="4.5"/>
-          <circle cx="324" cy="93.6" r="4.5"/>
-          <circle cx="436" cy="93.6" r="4.5"/>
-          <circle cx="548" cy="95.2" r="4.5"/>
-          <circle cx="660" cy="95.2" r="4.5"/>
-          <circle cx="772" cy="95.2" r="4.5"/>
-        </g>
-          <text class="plot-label" x="100" y="22.44">20.82%</text>
-          <text class="plot-label" x="212" y="22.44">20.82%</text>
-          <text class="plot-label" x="324" y="33.56">19.43%</text>
-          <text class="plot-label" x="436" y="39">18.75%</text>
-          <text class="plot-label" x="548" y="39.08">18.74%</text>
-          <text class="plot-label" x="660" y="39.08">18.74%</text>
-          <text class="plot-label" x="772" y="39.08">18.74%</text>
-          <text class="plot-label" x="100" y="190">0%</text>
-          <text class="plot-label" x="212" y="190">0%</text>
-          <text class="plot-label" x="324" y="82.6">13.30%</text>
-          <text class="plot-label" x="436" y="113.6">13.30%</text>
-          <text class="plot-label" x="548" y="115.2">13.10%</text>
-          <text class="plot-label" x="660" y="115.2">13.10%</text>
-          <text class="plot-label" x="772" y="115.2">13.10%</text>
-          <text class="plot-date" x="100" y="228">2021/03</text>
-          <text class="plot-date" x="212" y="228">2022/12/31</text>
-          <text class="plot-date" x="324" y="228">2023/12/31</text>
-          <text class="plot-date" x="436" y="228">2024/03/31</text>
-          <text class="plot-date" x="548" y="228">2024/12/31</text>
-          <text class="plot-date" x="660" y="228">2025/12/31</text>
-          <text class="plot-date" x="772" y="228">2026/09/30</text>
-      </svg>
-    </div>
-    <figcaption class="cap">各點依揭露時點排列。SKC 2024 年底圖表採 13.10%，轉投資明細的另一揭露值 12.85% 保留於下表。</figcaption>
-  </figure>
-  <div class="tbl-wrap" tabindex="0" role="region" aria-label="持股與累計投資表，可水平捲動">
-    <table class="ownership-table">
-      <caption>Chipletz 股東持股與累計投資時序</caption>
-      <thead>
-        <tr><th scope="col" rowspan="2">時點</th><th scope="colgroup" colspan="3">日月光</th><th scope="colgroup" colspan="3">SKC</th></tr>
-        <tr><th scope="col">持股比例</th><th scope="col">累計投入</th><th scope="col">持股（股）</th><th scope="col">持股比例</th><th scope="col">累計投入</th><th scope="col">持股（股）</th></tr>
-      </thead>
-      <tbody>
-      <tr><th scope="row">2021/03 <small>首次投資</small><sup><a href="#r7">[7]</a><a href="#ase21">[27]</a></sup></th><td>20.82%</td><td>800</td><td>當月股數未單獨核實</td><td>0%</td><td>0</td><td>0</td></tr>
-      <tr><th scope="row">2022/12/31<sup><a href="#ase22">[28]</a><a href="#ase22shares">[29]</a></sup></th><td>20.82%</td><td>800</td><td>3,245,436</td><td>0%</td><td>0</td><td>0</td></tr>
-      <tr><th scope="row">2023/12/31<sup><a href="#ase23">[30]</a><a href="#ase23shares">[31]</a><a href="#skc24">[47]</a></sup></th><td>19.43%</td><td>1,000</td><td>3,625,760</td><td>13.30%</td><td>約 1,568</td><td>2,535,496</td></tr>
-      <tr><th scope="row">2024/03/31<sup><a href="#r13">[12]</a><a href="#ase23shares">[31]</a><a href="#skc24q1">[38]</a><a href="#skc24">[47]</a></sup></th><td>18.75%</td><td>1,000</td><td>3,625,760</td><td>13.30%</td><td>約 1,568</td><td>2,535,496<a href="#skc-shares" aria-label="股數註 1">¹</a></td></tr>
-      <tr><th scope="row">2024/12/31<sup><a href="#r12">[11]</a><a href="#skc25">[39]</a><a href="#skc24">[47]</a><a href="#ase24shares">[48]</a></sup></th><td>18.74%</td><td>1,000</td><td>3,625,760</td><td>12.85%／13.10%<a href="#skc-2024" aria-label="持股比例註 2">²</a></td><td>約 1,568</td><td>2,535,496</td></tr>
-      <tr><th scope="row">2025/12/31<sup><a href="#r12">[11]</a><a href="#ase25shares">[33]</a><a href="#skc25">[39]</a></sup></th><td>18.74%</td><td>1,000</td><td>3,625,760</td><td>13.10%</td><td>約 1,568</td><td>2,535,496</td></tr>
-      <tr><th scope="row">2026/09/30<sup><a href="#ase26">[35]</a><a href="#ase26shares">[36]</a><a href="#skc26q2">[40]</a><a href="#skc26q3">[41]</a></sup></th><td>18.74%</td><td>1,000</td><td>3,625,760</td><td>13.10%</td><td>約 1,568</td><td>2,535,496<a href="#skc-shares" aria-label="股數註 1">¹</a></td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="chart-note">累計投入以萬美元為單位，為各期投入成本。SKC 原以韓元申報，美元金額按 2023 年 9 月 12 日首次取得股權時的匯率估算，後續沿用該成本。<sup><a href="#skc25">[39]</a><a href="#fxdaily">[45]</a></sup></p>
-  <p class="chart-note" id="skc-shares">¹ SKC 的 2024 年 3 月底與 2026 年 9 月底股數為推定值。2024 年第一季未見取得或處分，年度轉投資明細的期初、期末均為 2,535,496 股。2026 年半年報直接列示 2,535,496 股，第三季未見取得或處分，持股比例維持 13.10%。<sup><a href="#skc24q1">[38]</a><a href="#skc24">[47]</a><a href="#skc26q2">[40]</a><a href="#skc26q3">[41]</a></sup></p>
-  <p class="chart-note" id="skc-2024">² SKC 的 2024 年底持股比例有兩個揭露值。轉投資明細列 12.85%，2025 年財報的關聯企業持股表把 2024 年底比較數列為 13.10%。按轉投資明細比較，2024 年底為 12.85%，2025 年底為 13.10%，兩期均持有 2,535,496 股，2025 年新增取得為零。財報未說明差異原因。<sup><a href="#skc25">[39]</a></sup></p>
-  <p class="chart-note">SKC 2023 年底的 13.30% 採合併財報口徑，同一股東會公報中的個別財報列為 12.55%。<sup><a href="#skc23">[37]</a></sup></p>
-  <p>2023 年日月光加碼 200 萬美元，增加 380,324 股，持股比例由 20.82% 降至 19.43%。年報說明，ISE Labs 在當年 9 月及 10 月認購新發行特別股的比例低於原持股比例。<sup><a href="#ase22shares">[29]</a><a href="#ase23">[30]</a><a href="#ase23shares">[31]</a></sup>2024 年第三季，員工行使認股權等因素使持股降至 18.74%。<sup><a href="#r10">[10]</a><a href="#ase24">[32]</a></sup>SKC 自 2023 年入股後股數維持穩定，持股比例的變化未伴隨追加投資。<sup><a href="#skc25">[39]</a><a href="#skc26q3">[41]</a><a href="#skc24">[47]</a></sup></p>
-  <p>日月光財報將 Chipletz 列為關聯企業，理由是日月光參與董事會，能對重大決策施加影響。該投資的帳面價值為 2024 年底新台幣 2.55 億元，2025 年底新台幣 1.92 億元（折合 613 萬美元）。<sup><a href="#r10">[10]</a><a href="#r12">[11]</a></sup></p>
-
-  <h3>其他股東與投資公告</h3>
-  <div class="tbl-wrap"><table><tbody>
-    <tr><th>SKC（韓國）</th><td>2023/9/11 新聞稿：以策略投資人身分參與 Series B，取得約 12% 股權，最終比例待該輪募資結束確定；雙方同意不公開金額<sup><a href="#r3">[3]</a></sup>。韓媒同日報導相同內容<span class="tag media">媒體報導</span><sup><a href="#r14">[13]</a></sup></td></tr>
-    <tr><th>AMD</th><td>SKC 新聞稿寫明 AMD 與日月光為 Chipletz 主要股東<sup><a href="#r3">[3]</a></sup>；持股比例未查到公開資料</td></tr>
-    <tr><th>Kyocera Ventures、Applied Ventures、AMD Ventures</th><td>僅商業資料庫列為投資人<span class="tag third">第三方資料庫</span><sup><a href="#r15">[14]</a><a href="#r16">[15]</a></sup>，未查到公司或投資方公告</td></tr>
-  </tbody></table></div>
-
-  <h3>募資紀錄與來源對照</h3>
-  <div class="tbl-wrap"><table>
-    <thead><tr><th>來源</th><th>輪次與日期</th><th>金額</th></tr></thead>
-    <tbody>
-      <tr><td>SKC 新聞稿<sup><a href="#r3">[3]</a></sup></td><td>Series B（2023/9/11 公告）</td><td>未公開</td></tr>
-      <tr><td>CB Insights<span class="tag third">第三方資料庫</span><sup><a href="#r26">[25]</a></sup></td><td>Series B：2023/9/11</td><td>未列</td></tr>
-      <tr><td>Caplight<span class="tag third">第三方資料庫</span><sup><a href="#r15">[14]</a></sup></td><td>Series B：2023/8/25</td><td>累計 2,325 萬美元</td></tr>
-      <tr><td>PitchBook<span class="tag third">第三方資料庫</span><sup><a href="#r16">[15]</a></sup></td><td>Series A：2023/9/11（900 萬美元）；Series B：2024/2/1；早期創投輪：2024/11/1</td><td>累計 3,220 萬美元</td></tr>
-      <tr><td>Edaily<span class="tag media">媒體報導</span><sup><a href="#sea">[42]</a></sup></td><td>S.E.A. 策略投資（2026/6/24）</td><td>未列金額或持股比例</td></tr>
-    </tbody>
-  </table></div>
-  <span class="diff">各資料庫的輪次名稱、日期與累計金額不一致：SKC 稱 2023/9 為 Series B，PitchBook 標為 Series A；累計金額 Caplight 為 2,325 萬美元、PitchBook 為 3,220 萬美元。公司未公布募資總額。SEC EDGAR 全文搜尋未查得由 Chipletz 申報的 Form D 或 D/A。<sup><a href="#edgar">[43]</a></sup></span>
-
-  <div id="s3f">
-  <h3>期末淨資產與各期虧損</h3>
-  <figure class="chart report-chart">
-    <h4>Chipletz 期末淨資產 <small>萬美元</small></h4>
-    <p class="scroll-hint">向右滑動可同步查看兩張圖的後續期間。</p>
-    <div class="chart-scroll finance-plot" tabindex="0" role="region" aria-label="兩張對齊的財務圖，可水平捲動">
-      <svg viewBox="0 0 830 211" role="img" aria-labelledby="assets-title assets-desc">
-        <title id="assets-title">Chipletz 期末淨資產</title>
-        <desc id="assets-desc">依序為 2023 年底 1,927 萬美元、2024 年底 1,834 萬美元、2025 年底 946 萬美元，至 2026 年 9 月底轉為負 446 萬美元。</desc>
-          <line class="plot-grid" x1="60" x2="806" y1="32" y2="32"/><text class="plot-tick" x="52" y="36">2,000</text>
-          <line class="plot-grid" x1="60" x2="806" y1="87" y2="87"/><text class="plot-tick" x="52" y="91">1,000</text>
-          <line class="plot-zero" x1="60" x2="806" y1="142" y2="142"/><text class="plot-tick" x="52" y="146">0</text>
-          <line class="plot-grid" x1="60" x2="806" y1="169.5" y2="169.5"/><text class="plot-tick" x="52" y="173.5">−500</text>
-        <g class="series-assets">
-          <polyline class="plot-line" points="138,36.015 326,41.13 514,89.97 702,166.53"/>
-          <circle cx="138" cy="36.015" r="5"/>
-          <circle cx="326" cy="41.13" r="5"/>
-          <circle cx="514" cy="89.97" r="5"/>
-          <circle cx="702" cy="166.53" r="5"/>
-        </g>
-          <text class="plot-label" x="138" y="24.015">1,927</text>
-          <text class="plot-label" x="326" y="29.13">1,834</text>
-          <text class="plot-label" x="514" y="77.97">946</text>
-          <text class="plot-label" x="702" y="154.53">−446</text>
-          <text class="plot-date" x="138" y="199">2023/12/31</text>
-          <text class="plot-date" x="326" y="199">2024/12/31</text>
-          <text class="plot-date" x="514" y="199">2025/12/31</text>
-          <text class="plot-date" x="702" y="199">2026/09/30</text>
-      </svg>
-      <h4>Chipletz 各期虧損 <small>萬美元</small></h4>
-      <svg viewBox="0 0 830 215" role="img" aria-labelledby="loss-title loss-desc">
-        <title id="loss-title">Chipletz 各期虧損</title>
-        <desc id="loss-desc">2023、2024、2025 年全年分別虧損 193、33、1,161 萬美元。斜線柱代表 2026 年前九個月虧損 1,425 萬美元。</desc>
-        <defs><pattern id="partial-year" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="var(--cz-soft)"/><path d="M 0 0 V 8" stroke="var(--cz)" stroke-width="4"/></pattern></defs>
-          <line class="plot-zero" x1="60" x2="806" y1="28" y2="28"/><text class="plot-tick" x="52" y="32">0</text>
-          <line class="plot-grid" x1="60" x2="806" y1="74" y2="74"/><text class="plot-tick" x="52" y="78">−500</text>
-          <line class="plot-grid" x1="60" x2="806" y1="120" y2="120"/><text class="plot-tick" x="52" y="124">−1,000</text>
-          <line class="plot-grid" x1="60" x2="806" y1="166" y2="166"/><text class="plot-tick" x="52" y="170">−1,500</text>
-          <rect x="105" y="28" width="66" height="17.756" fill="var(--cz)"/>
-          <rect x="293" y="28" width="66" height="3.036" fill="var(--cz)"/>
-          <rect x="481" y="28" width="66" height="106.812" fill="var(--cz)"/>
-          <rect x="669" y="28" width="66" height="131.1" fill="url(#partial-year)"/>
-          <text class="plot-label" x="138" y="63.756">−193</text>
-          <text class="plot-label" x="326" y="49.036">−33</text>
-          <text class="plot-label" x="514" y="152.812">−1,161</text>
-          <text class="plot-label" x="702" y="177.1">−1,425</text>
-          <text class="plot-date" x="138" y="203">2023 全年</text>
-          <text class="plot-date" x="326" y="203">2024 全年</text>
-          <text class="plot-date" x="514" y="203">2025 全年</text>
-          <text class="plot-date" x="702" y="203">2026 年 1–9 月</text>
-      </svg>
-    </div>
-    <figcaption class="cap">淨資產為各期末的資產減負債。2023–2025 年採全年繼續營業淨損；2026 年採前九個月淨損，取自日月光揭露的「被投資公司本期損益」，以斜線柱標示。<sup><a href="#skc23">[37]</a><a href="#skc25">[39]</a><a href="#skc26q3">[41]</a><a href="#ase26shares">[36]</a><a href="#fxdaily">[45]</a><a href="#fxannual">[46]</a></sup></figcaption>
-  </figure>
-  <p>2026 年前九個月虧損 1,425 萬美元，已超過 2025 全年的 1,161 萬美元。按日月光兩期合併財報附表的「被投資公司本期損益」比較，2025 年同期虧損 654.1 萬美元。<sup><a href="#ase26shares">[36]</a><a href="#skc25">[39]</a><a href="#ase25q3">[34]</a></sup></p>
-  <h3>各期財務揭露</h3>
-  <div class="tbl-wrap"><table>
-    <thead><tr><th scope="col">時點</th><th scope="col">財務揭露（萬美元）</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">2021 年 3 月</th><td>日月光首次投資的隱含股權估值約 3,842 萬美元。同一時點的總資產未查得。<sup><a href="#r7">[7]</a></sup></td></tr>
-      <tr><th scope="row">2022 年底</th><td>日月光投控對該股權投資認列減損 199.2 萬美元。<sup><a href="#ase22">[28]</a></sup></td></tr>
-      <tr><th scope="row">2023 年底</th><td>營收約 90 萬美元，繼續營業淨損約 193 萬美元。總資產約 1,942 萬美元，淨資產約 1,927 萬美元。<sup><a href="#skc23">[37]</a><a href="#fxdaily">[45]</a><a href="#fxannual">[46]</a></sup></td></tr>
-      <tr><th scope="row">2024 年底</th><td>營收為 0 萬美元，繼續營業淨損約 33 萬美元。總資產約 1,894 萬美元，淨資產約 1,834 萬美元。<sup><a href="#skc25">[39]</a><a href="#fxdaily">[45]</a><a href="#fxannual">[46]</a></sup></td></tr>
-      <tr><th scope="row">2025 年底</th><td>營收為 0 萬美元，繼續營業淨損約 1,161 萬美元。總資產約 1,584 萬美元，淨資產約 946 萬美元。<sup><a href="#skc25">[39]</a><a href="#fxdaily">[45]</a><a href="#fxannual">[46]</a></sup></td></tr>
-      <tr><th scope="row">2026 年 9 月底</th><td>前九個月虧損 1,425 萬美元，期末淨資產約 <b>−446 萬美元</b>。同期營收及總資產未查得。<sup><a href="#ase26shares">[36]</a><a href="#skc26q3">[41]</a><a href="#fxdaily">[45]</a></sup></td></tr>
-    </tbody>
-  </table></div>
-  <p>截至 2026 年 9 月底，Chipletz 的負債已超過資產。公開資料缺少現金餘額、現金流及債務到期明細，無法據此估算現有資金可支應多久。<sup><a href="#skc26q3">[41]</a></sup></p>
-  <p>SKC 提及與玻璃基板業務的協同效益，S.E.A. 表示會把先進封裝需求納入設備開發。Siemens 案例指出 Smart Substrate 示範載具已完成設計與 tape-out，公開資料尚未確認量產客戶或訂單。<sup><a href="#r3">[3]</a><a href="#sea">[42]</a><a href="#r5">[5]</a><a href="#vlsi">[44]</a></sup></p>
-  </div>
-</section>
-
-<section id="s6">
-  <h2><span class="no">6</span>SKC／Absolics 玻璃基板相關資訊</h2>
-  <p>SKC 在 2023/9/11 投資新聞稿中說明：投資 Chipletz 著眼於與其高效能運算晶片玻璃基板事業的綜效；SKC 將結合旗下玻璃基板產能與 Chipletz 的封裝設計、架構技術及客戶網絡，並共同推動研發與因應美國《晶片與科學法案》<sup><a href="#r3">[3]</a></sup>。</p>
-  <div class="note">未查到 Chipletz 自行公布採用玻璃基板的資料。以下為 SKC 旗下玻璃基板公司 Absolics 的公開資訊，供對照。</div>
-  <div class="tbl-wrap"><table><tbody>
-    <tr><th>公司</th><td>Absolics 為 SKC 於 2021 年設立的玻璃基板公司，工廠位於美國喬治亞州 Covington<sup><a href="#r3">[3]</a></sup>；SKC 持股 70.05%（2026/9/4）<span class="tag media">媒體報導</span><sup><a href="#r27">[26]</a></sup></td></tr>
-    <tr><th>美國政府補助</th><td>美國商務部 CHIPS 先進封裝製造計畫（NAPMP）核定 Absolics 研發補助 1 億美元<sup><a href="#r23">[22]</a></sup>；另獲 CHIPS 法案生產補助 7,500 萬美元<span class="tag media">媒體報導</span><sup><a href="#r24">[23]</a></sup></td></tr>
-    <tr><th>量產進度</th><td>已產出量產樣品、進入客戶認證，報導指認證客戶包括 AMD 與 AWS，目標 2026 年底量產<span class="tag media">媒體報導</span><span class="tag one">單一來源</span><sup><a href="#r25">[24]</a></sup>；Absolics 未公布已通過認證的客戶</td></tr>
-  </tbody></table></div>
-</section>
-
-<section id="srcs">
-  <h2><span class="no">＃</span>資料來源</h2>
-  <ol class="src">
-    <li id="r1">Chipletz 官網首頁：<a href="https://www.chipletz.com/" target="_blank" rel="noopener">https://www.chipletz.com/</a></li>
-    <li id="r2">Chipletz 官網 Company 頁：<a href="https://www.chipletz.com/company" target="_blank" rel="noopener">https://www.chipletz.com/company</a></li>
-    <li id="r3">SKC 新聞稿（2023/9/11）：<a href="https://www.skc.kr/eng/Conmmunication/pr/newsDetail.do?seq=1555" target="_blank" rel="noopener">https://www.skc.kr/eng/Conmmunication/pr/newsDetail.do?seq=1555</a></li>
-    <li id="r4">Siemens 新聞稿（2023/1/12）：<a href="https://newsroom.sw.siemens.com/en-US/chipletz-smart-substrate-xpedition/" target="_blank" rel="noopener">https://newsroom.sw.siemens.com/en-US/chipletz-smart-substrate-xpedition/</a></li>
-    <li id="r5">Siemens 客戶案例：<a href="https://resources.sw.siemens.com/en-US/case-study-chipletz" target="_blank" rel="noopener">https://resources.sw.siemens.com/en-US/case-study-chipletz</a></li>
-    <li id="r6">Siemens 客戶案例（葡文頁，載有首批產品交付時程）：<a href="https://resources.sw.siemens.com/pt-BR/case-study-chipletz" target="_blank" rel="noopener">https://resources.sw.siemens.com/pt-BR/case-study-chipletz</a></li>
-    <li id="r7">日月光 2021 年第一季合併財報：<a href="https://media-aseholdco.todayir.com/20210629103307360451247_en.pdf" target="_blank" rel="noopener">https://media-aseholdco.todayir.com/20210629103307360451247_en.pdf</a></li>
-    <li id="r8">日月光 2023 年第三季合併財報：<a href="https://media-aseholdco.todayir.com/20240328173445717223975_en.pdf" target="_blank" rel="noopener">https://media-aseholdco.todayir.com/20240328173445717223975_en.pdf</a></li>
-    <li id="r9">日月光 2024 年第二季合併財報（含 2023 年同期及年底比較數）：<a href="https://media-aseholdco.todayir.com/20241118105437535009394_en.pdf" target="_blank" rel="noopener">https://media-aseholdco.todayir.com/20241118105437535009394_en.pdf</a></li>
-    <li id="r10">日月光 2024 年第三季合併財報：<a href="https://media-aseholdco.todayir.com/20241118105437735009394_en.pdf" target="_blank" rel="noopener">https://media-aseholdco.todayir.com/20241118105437735009394_en.pdf</a></li>
-    <li id="r12">日月光投控 2025 年 Form 20-F（採用權益法之投資附註）：<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R21.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R21.htm</a></li>
-    <li id="r13">日月光 2025 年第一季合併財報（被投資公司資訊）：<a href="https://media-aseholdco.todayir.com/20251110153634318550580_en.pdf" target="_blank" rel="noopener">https://media-aseholdco.todayir.com/20251110153634318550580_en.pdf</a></li>
-    <li id="r14">KED Global（2023/9/11）：<a href="https://www.kedglobal.com/newsView/ked202309110010" target="_blank" rel="noopener">https://www.kedglobal.com/newsView/ked202309110010</a></li>
-    <li id="r15">Caplight：<a href="https://www.caplight.com/company/chipletsemiconductors" target="_blank" rel="noopener">https://www.caplight.com/company/chipletsemiconductors</a></li>
-    <li id="r16">PitchBook：<a href="https://pitchbook.com/profiles/company/516037-06" target="_blank" rel="noopener">https://pitchbook.com/profiles/company/516037-06</a></li>
-    <li id="r17">CB Insights：<a href="https://www.cbinsights.com/company/chipletz" target="_blank" rel="noopener">https://www.cbinsights.com/company/chipletz</a></li>
-    <li id="r18">Justia 專利（發明人 Bryan Black）：<a href="https://patents.justia.com/inventor/bryan-black" target="_blank" rel="noopener">https://patents.justia.com/inventor/bryan-black</a></li>
-    <li id="r19">Justia 專利（權利人 Chipletz, Inc.）：<a href="https://patents.justia.com/assignee/chipletz-inc" target="_blank" rel="noopener">https://patents.justia.com/assignee/chipletz-inc</a></li>
-    <li id="r20">Chipletz 官網部落格（2026/3/6）：<a href="https://www.chipletz.com/post/chipletz-at-designcon-2026" target="_blank" rel="noopener">https://www.chipletz.com/post/chipletz-at-designcon-2026</a></li>
-    <li id="r21">Applied Materials 2025 Leaders Roundtable Report：<a href="https://www.appliedmaterials.com/content/dam/site/company/news/doc/newsroom/2025-leaders-roundtable-report.pdf.coredownload.inline.pdf" target="_blank" rel="noopener">https://www.appliedmaterials.com/content/dam/site/company/news/doc/newsroom/2025-leaders-roundtable-report.pdf.coredownload.inline.pdf</a></li>
-    <li id="r22">Chipletz LinkedIn：<a href="https://www.linkedin.com/company/chipletz" target="_blank" rel="noopener">https://www.linkedin.com/company/chipletz</a></li>
-    <li id="r23">美國 NIST CHIPS NAPMP 最終補助公告：<a href="https://www.nist.gov/node/1872091" target="_blank" rel="noopener">https://www.nist.gov/node/1872091</a></li>
-    <li id="r24">KED Global（2024/11/22）：<a href="https://www.kedglobal.com/korean-chipmakers/newsView/ked202411220005" target="_blank" rel="noopener">https://www.kedglobal.com/korean-chipmakers/newsView/ked202411220005</a></li>
-    <li id="r25">Tom's Hardware，玻璃基板發展藍圖：<a href="https://www.tomshardware.com/uk/tech-industry/manufacturing/glass-substrate-roadmap-examined" target="_blank" rel="noopener">https://www.tomshardware.com/uk/tech-industry/manufacturing/glass-substrate-roadmap-examined</a></li>
-    <li id="r26">CB Insights 募資頁：<a href="https://www.cbinsights.com/company/chipletz/financials" target="_blank" rel="noopener">https://www.cbinsights.com/company/chipletz/financials</a></li>
-    <li id="r27">電子新聞（etnews，2026/9/4）：<a href="https://www.etnews.com/20260904000339" target="_blank" rel="noopener">https://www.etnews.com/20260904000339</a></li>
-    <li id="ase21">日月光投控 2021 年 Form 20-F：<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312522087341/d272809d20f.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/1122411/000119312522087341/d272809d20f.htm</a></li>
-    <li id="ase22">日月光投控 2022 年 Form 20-F：<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312523095811/d418771d20f.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/1122411/000119312523095811/d418771d20f.htm</a></li>
-    <li id="ase22shares">日月光投控 2022 年年報（投資明細，FinancialFilings 收錄）：<a href="https://financialfilings.com/filings/aseh-3711/annual-report/2023/34544600/" target="_blank" rel="noopener">https://financialfilings.com/filings/aseh-3711/annual-report/2023/34544600/</a></li>
-    <li id="ase23">日月光投控 2023 年 Form 20-F（特別股認購）：<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312524085380/R19.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/1122411/000119312524085380/R19.htm</a></li>
-    <li id="ase23shares">日月光投控 2023 年個體財務報告（投資明細）：<a href="https://www.chinaflashmarket.com/Uploads/Report/20240409165541302076.pdf#page=59" target="_blank" rel="noopener">https://www.chinaflashmarket.com/Uploads/Report/20240409165541302076.pdf#page=59</a></li>
-    <li id="ase24">日月光投控 2024 年 Form 20-F：<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312525064603/d889608d20f.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/1122411/000119312525064603/d889608d20f.htm</a></li>
-    <li id="ase25shares">日月光投控 2025 年年報（投資明細，FinancialFilings 收錄）：<a href="https://financialfilings.com/filings/aseh-3711/annual-report/2026/69063423/" target="_blank" rel="noopener">https://financialfilings.com/filings/aseh-3711/annual-report/2026/69063423/</a></li>
-    <li id="ase25q3">日月光投控 2025 年第三季合併財報（FinancialFilings 收錄）：<a href="https://financialfilings.com/filings/aseh-3711/interim-quarterly-report/2025/34545894/" target="_blank" rel="noopener">https://financialfilings.com/filings/aseh-3711/interim-quarterly-report/2025/34545894/</a></li>
-    <li id="ase26">日月光投控 2026 年第三季合併財報（FinancialFilings 收錄）：<a href="https://financialfilings.com/filings/aseh-3711/interim-quarterly-report/2026/76067414/" target="_blank" rel="noopener">https://financialfilings.com/filings/aseh-3711/interim-quarterly-report/2026/76067414/</a></li>
-    <li id="ase26shares">日月光投控 2026 年第三季合併財報附表（FinancialFilings 收錄）：<a href="https://financialfilings.com/filings/aseh-3711/interim-quarterly-report/2026/76067022/" target="_blank" rel="noopener">https://financialfilings.com/filings/aseh-3711/interim-quarterly-report/2026/76067022/</a></li>
-    <li id="skc23">SKC 2024 年股東會公報（含 2023 年財報）：<a href="https://www.skc.kr/upload/ea/20240226/20240226174509343004.pdf" target="_blank" rel="noopener">https://www.skc.kr/upload/ea/20240226/20240226174509343004.pdf</a></li>
-    <li id="skc24q1">SKC 2024 年第一季報告（DART 公告）：<a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240516001799" target="_blank" rel="noopener">https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240516001799</a></li>
-    <li id="skc25">SKC 2025 年度修正版事業報告（DART 公告）：<a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260610000521" target="_blank" rel="noopener">https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260610000521</a></li>
-    <li id="skc26q2">SKC 2026 年半年報（DART 公告）：<a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003336" target="_blank" rel="noopener">https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003336</a></li>
-    <li id="skc26q3">SKC 2026 年第三季報告（DART 公告）：<a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001826" target="_blank" rel="noopener">https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001826</a></li>
-    <li id="sea">Edaily（2026/6/24，S.E.A. 策略投資報導）：<a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=02860166645485000" target="_blank" rel="noopener">https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=02860166645485000</a></li>
-    <li id="edgar">SEC EDGAR 的 Chipletz 全文搜尋：<a href="https://www.sec.gov/edgar/search/#/q=Chipletz&amp;dateRange=all" target="_blank" rel="noopener">https://www.sec.gov/edgar/search/#/q=Chipletz&amp;dateRange=all</a></li>
-    <li id="vlsi">VLSI Research 的 Smart Substrate 技術與商業化分析：<a href="https://www.vlsi.kr/en/chipletz-smart-substrate-deep-dive-en/" target="_blank" rel="noopener">https://www.vlsi.kr/en/chipletz-smart-substrate-deep-dive-en/</a></li>
-    <li id="fxdaily">FRED 韓元兌美元每日即期匯率：<a href="https://fred.stlouisfed.org/data/DEXKOUS" target="_blank" rel="noopener">https://fred.stlouisfed.org/data/DEXKOUS</a></li>
-    <li id="fxannual">FRED 韓元兌美元年度平均匯率：<a href="https://fred.stlouisfed.org/data/AEXKOUS" target="_blank" rel="noopener">https://fred.stlouisfed.org/data/AEXKOUS</a></li>
-    <li id="skc24">SKC 2024 年度修正版事業報告（DART 公告）：<a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250318001448" target="_blank" rel="noopener">https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250318001448</a></li>
-    <li id="ase24shares">日月光投控 2024 年年報（投資明細，FinancialFilings 收錄）：<a href="https://financialfilings.com/filings/aseh-3711/annual-report/2025/69063421/" target="_blank" rel="noopener">https://financialfilings.com/filings/aseh-3711/annual-report/2025/69063421/</a></li>
-  </ol>
-</section>
-
+<img alt="Chipletz 標誌" class="hdlogo" src="https://static.wixstatic.com/media/763e6e_878a72b2325342658032cae1c4f18150~mv2.png"/>
+<h1>Chipletz, Inc. 公司概況</h1>
+<div class="lhs">美國先進封裝基板設計公司｜官網 <a href="https://www.chipletz.com/" rel="noopener" target="_blank">chipletz.com</a></div>
+<div class="disc">本報告僅供參考<span>內容整理自公開資料與 Chipletz 提供的投資簡報</span></div>
+<div class="legend">
+<span><span class="tag media">媒體報導</span> 來源為媒體報導，公司未正式公告</span>
+<span><span class="tag third">第三方資料庫</span> 來源為商業資料庫</span>
+<span><span class="tag one">單一來源</span> 目前僅有單一來源</span>
+<span><span style="color:var(--warn);font-weight:700">⚑</span> 不同來源說法不一致</span>
+<span class="asof">資料查核至 2026/11/30</span>
 </div>
-</body>
-</html>
+<nav aria-label="目錄" class="toc"><div class="toc-h">目錄</div>
+<div class="toc-cols">
+<div class="toc-col"><div class="toc-sub">公司</div>
+<a href="#s1"><b>1</b><span>公司基本資料</span></a><a href="#s2"><b>2</b><span>經營團隊</span></a><a href="#s3"><b>3</b><span>時間軸：2016–2028</span></a></div>
+<div class="toc-col"><div class="toc-sub">技術與產品</div>
+<a href="#s4"><b>4</b><span>技術與產品</span></a><a href="#s6"><b>6</b><span>玻璃基板相關資訊</span></a></div>
+<div class="toc-col"><div class="toc-sub">股東與財務</div>
+<a href="#s5"><b>5</b><span>股東、募資與財務</span></a><a href="#srcs"><b>＃</b><span>資料來源</span></a></div>
+</div></nav>
+</header>
+<section id="s1">
+<h2><span class="no">1</span>公司基本資料</h2>
+<div class="tbl-wrap"><table><tbody>
+<tr><th>公司全名</th><td>Chipletz, Inc.</td></tr>
+<tr><th>成立</th><td>2016 年於 AMD 內部以公司內創業（CIC）形式成立，2021 年分拆；官網寫 2021 年登記設立（incorporated in 2021）</td></tr>
+<tr><th>總部</th><td>13301 Galleria Circle Suite B-250, Bee Cave, TX 78738, USA</td></tr>
+<tr><th>業務定位</th><td>AI 先進封裝；無晶圓廠（fabless），已建置專屬供應鏈 6 億美元以上。日月光財報列為無晶圓廠基板設計公司（fabless substrate design house）</td></tr>
+<tr><th>產能</th><td>每年 100–200 萬顆</td></tr>
+<tr><th>上市狀態</th><td>未上市</td></tr>
+<tr><th>營收／獲利</th><td>2023 年營收約 90 萬美元；2024、2025 年營收為 0 萬美元；2023–2025 年均為淨損（見第 5 段）</td></tr>
+<tr><th>員工數</th><td>22 人（2025/2/2）<span class="tag third">第三方資料庫</span><span class="tag one">單一來源</span><sup><a href="#r35">[35]</a></sup></td></tr>
+<tr><th>專利</th><td>14 件申請<span class="tag third">第三方資料庫</span><sup><a href="#r37">[37]</a></sup>；美國專利資料庫可查到獲准日期 2025/4/29、2025/6/17、2026/3/3 的核准專利</td></tr>
+</tbody></table></div><div class="srcline"><b>來源</b><a href="https://www.chipletz.com/" rel="noopener" target="_blank">Chipletz 官網首頁</a>、<a href="https://www.chipletz.com/company" rel="noopener" target="_blank">Chipletz 官網 Company 頁</a>、Chipletz 投資簡報（2026/10/30）、<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R21.htm" rel="noopener" target="_blank">日月光 2025 年度 Form 20-F</a>、<a href="https://www.skc.kr/eng/Conmmunication/pr/newsDetail.do?seq=1555" rel="noopener" target="_blank">SKC 新聞稿（2023/9/11）</a>、<a href="https://www.skc.kr/upload/ea/20240226/20240226174509343004.pdf#page=220" rel="noopener" target="_blank">SKC 2024 年股東會公報</a>、<a href="https://samara.kr/disclosure/20260610000521" rel="noopener" target="_blank">SKC 2025 年度修正版事業報告</a>、<a href="https://www.caplight.com/company/chipletsemiconductors" rel="noopener" target="_blank">Caplight</a>、<a href="https://www.cbinsights.com/company/chipletz" rel="noopener" target="_blank">CB Insights</a>、<a href="https://patents.justia.com/inventor/bryan-black" rel="noopener" target="_blank">Justia 專利（發明人 Bryan Black）</a>、<a href="https://patents.justia.com/assignee/chipletz-inc" rel="noopener" target="_blank">Justia 專利（權利人 Chipletz, Inc.）</a>、<a href="https://fred.stlouisfed.org/data/DEXKOUS" rel="noopener" target="_blank">FRED 韓元兌美元匯率</a></div>
+</section>
+<section id="s2">
+<h2><span class="no">2</span>經營團隊</h2>
+<p>經營團隊主要成員來自 AMD，參與過的產品包括 AMD Fiji（2015）、AMD EPYC（2018）、Intel＋AMD（2018）、AMD MI300（2023）及 El Capitan 超級電腦。</p>
+<div class="team">
+<div class="person"><img alt="Bryan Black" src="https://static.wixstatic.com/media/b293c1_bc5293a5f24e48daa81c0b9590a1686f~mv2.jpg"/><div><b>Bryan Black</b><span class="role">CEO、董事長、共同創辦人</span><p>前 AMD Senior Fellow，架構設計與封裝經驗 20 年以上；設計 HBM 與 Fiji GPU，主導晶粒堆疊產品藍圖，率先導入中介層與 3D 技術。</p><div class="flag"><span class="fh">⚑ 經歷說法不同</span><span class="r"><i>公司</i>前 AMD Senior Fellow（官網與公司簡報相同）</span><span class="r"><i>SKC 新聞稿</i>任職 Intel 及「AMS」逾 20 年</span></div></div></div>
+<div class="person"><img alt="Jay Owen" src="https://static.wixstatic.com/media/b293c1_318e8366158440879ffbac52cfcd8d0e~mv2.jpg"/><div><b>Jay Owen</b><span class="role">總裁</span><p>負責策略、合作夥伴與營運；曾任 AMD 爭取美國能源部（DOE）百億億次運算（exascale）計畫的業務負責人。</p><div class="flag"><span class="fh">⚑ 兩個官方說法</span><span class="r"><i>公司簡報</i>負責策略、合作夥伴與營運</span><span class="r"><i>官網</i>負責業務營運、市場定位與客戶關係</span></div></div></div>
+<div class="person"><img alt="Michael Su" src="https://static.wixstatic.com/media/b293c1_d6113048e2cc41bba6066538c8b2da8f~mv2.jpg"/><div><b>Michael Su</b><span class="role">CTO、共同創辦人</span><p>負責研發、技術方向與產品開發。前 AMD Senior Fellow，矽晶片與封裝整合、被動元件、製造及可靠度經驗 20 年以上，參與定義 AMD 每一項封裝方案。</p><div class="flag"><span class="fh">⚑ 兩個官方說法</span><span class="r"><i>公司簡報</i>參與定義 AMD 每一項封裝方案</span><span class="r"><i>官網</i>負責開發 AMD 幾乎所有封裝方案</span></div></div></div>
+<div class="person"><img alt="Michael Alfano" src="https://static.wixstatic.com/media/b293c1_a26b33bc657e499899fa4e539f476080~mv2.jpg"/><div><b>Michael Alfano</b><span class="role">首席架構師、產品副總裁</span><p>負責可製造性與量產。前 AMD Fellow，20 年以上經驗，負責 AMD 2.5D 繪圖產品與小晶片伺服器產品的端到端製造與執行。</p></div></div>
+<div class="person"><img alt="Jeff Cain" src="https://static.wixstatic.com/media/b293c1_3eaacfbbceb94ec9b9f4e5672440ad77~mv2.jpg"/><div><b>Jeff Cain</b><span class="role">工程副總裁</span><p>帶領設計工程團隊，負責基板與封裝的訊號及電源完整性；曾主持 AVX 企業研發團隊，更早在 Cisco 帶領交換器與路由器系統工程團隊。</p></div></div>
+<div class="person"><img alt="Matthew Janiga" src="https://static.wixstatic.com/media/b293c1_8aa76fd6dd134dddaaa18760ae373357~mv2.jpg"/><div><b>Matthew Janiga</b><span class="role">營運副總裁</span><p>負責製造流程、供應鏈與生產工程營運；具 25 年半導體技術與工程管理經驗。</p></div></div>
+</div>
+<p style="font-size:13px;color:var(--ink2);margin-top:12px">Bryan Black 以 Chipletz 董事長身分出席 Applied Materials 2025 年產業領袖圓桌會議。</p><div class="srcline"><b>來源</b><a href="https://www.chipletz.com/company" rel="noopener" target="_blank">Chipletz 官網 Company 頁</a>、Chipletz 投資簡報（2026/10/30）、<a href="https://www.skc.kr/eng/Conmmunication/pr/newsDetail.do?seq=1555" rel="noopener" target="_blank">SKC 新聞稿（2023/9/11）</a>、<a href="https://www.appliedmaterials.com/content/dam/site/company/news/doc/newsroom/2025-leaders-roundtable-report.pdf.coredownload.inline.pdf" rel="noopener" target="_blank">Applied Materials 2025 Leaders Roundtable Report</a></div>
+</section>
+<section id="s3">
+<h2><span class="no">3</span>時間軸：2016–2028<span class="lhs">（藍色＝Chipletz、綠色＝日月光、橘色＝SKC）</span></h2>
+<ul class="tl">
+<li><span class="d">2016</span><span class="t">在 AMD 內部以 CIC 形式成立</span></li>
+<li><span class="d">2021</span><span class="t">自 AMD 分拆，登記設立 Chipletz, Inc.</span></li>
+<li class="a"><span class="d">2021/3</span><span class="t">日月光子公司 ISE Labs 投資 800 萬美元，持股 20.82%</span></li>
+<li><span class="d">2023/1/12</span><span class="t">Siemens 宣布 Chipletz 選用其 EDA 工具開發 Smart Substrate</span></li>
+<li class="s"><span class="d">2023/9/11</span><span class="t">SKC 公告參與 Series B，取得約 12% 股權</span></li>
+<li class="a"><span class="d">2023/9/30</span><span class="t">ISE Labs 認購新股，日月光持股降為 19.79%</span></li>
+<li class="a"><span class="d">2024/9/30</span><span class="t">員工認股權行使等因素，日月光持股降為 18.74%</span></li>
+<li><span class="d">2025/4/29、2025/6/17</span><span class="t">各取得一項美國專利</span></li>
+<li><span class="d">2026/2</span><span class="t">DesignCon 2026 發表晶片間高速介面論文</span></li>
+<li><span class="d">2026/3/3</span><span class="t">取得美國專利（申請日 2025/6/16）</span></li>
+<li><span class="d">2026/7/2</span><span class="t">專利申請公開（申請日 2026/2/24）</span></li>
+<li class="futh">以下為公司規劃（公司簡報，2026/10/30）</li><li class="fut"><span class="d">2026/12</span><span class="t">PowerCore™ 2.0 設計定案（TO）</span></li><li class="fut"><span class="d">2027/1</span><span class="t">AMD 開發案依共同開發協議（JDA）送樣</span></li><li class="fut"><span class="d">2027 第四季</span><span class="t">CapCore™ 出貨目標；Astera Labs 開發案出貨目標</span></li><li class="fut"><span class="d">2028 第一季</span><span class="t">PowerCore™ 1.0 出貨目標；AMD 開發案出貨目標</span></li><li class="fut"><span class="d">2028 上半年</span><span class="t">HS-2（未具名客戶）開發案出貨目標</span></li><li class="fut"><span class="d">2028 下半年</span><span class="t">PowerCore™ 2.0 出貨目標</span></li>
+</ul><div class="srcline"><b>來源</b><a href="https://www.chipletz.com/company" rel="noopener" target="_blank">Chipletz 官網 Company 頁</a>、<a href="https://www.chipletz.com/post/chipletz-at-designcon-2026" rel="noopener" target="_blank">Chipletz 官網部落格（2026/3/6）</a>、Chipletz 投資簡報（2026/10/30）、<a href="https://media-aseholdco.todayir.com/20210629103307360451247_en.pdf" rel="noopener" target="_blank">日月光 2021 年第一季合併財報</a>、<a href="https://media-aseholdco.todayir.com/20240328173445717223975_en.pdf" rel="noopener" target="_blank">日月光 2023 年第三季合併財報</a>、<a href="https://media-aseholdco.todayir.com/20241118105437735009394_en.pdf" rel="noopener" target="_blank">日月光 2024 年第三季合併財報</a>、<a href="https://www.skc.kr/eng/Conmmunication/pr/newsDetail.do?seq=1555" rel="noopener" target="_blank">SKC 新聞稿（2023/9/11）</a>、<a href="https://newsroom.sw.siemens.com/en-US/chipletz-smart-substrate-xpedition/" rel="noopener" target="_blank">Siemens 新聞稿（2023/1/12）</a>、<a href="https://patents.justia.com/inventor/bryan-black" rel="noopener" target="_blank">Justia 專利（發明人 Bryan Black）</a>、<a href="https://patents.justia.com/assignee/chipletz-inc" rel="noopener" target="_blank">Justia 專利（權利人 Chipletz, Inc.）</a></div>
+</section>
+<section id="s4">
+<h2><span class="no">4</span>技術與產品</h2>
+<p>Chipletz 的封裝方案不使用中介層或橋接（bridge），客戶晶粒可來自任何晶圓代工廠，基板內可內嵌光學、電源等元件，元件尺寸最大 500 × 500 mm；平均售價（ASP）與台積電相當。</p>
+<div class="flag"><span class="fh">⚑ 兩個官方說法：產品名稱</span><span class="r"><i>公司簡報</i>CapCore™、PowerCore™</span><span class="r"><i>官網、Siemens 案例</i>Smart Substrate™</span></div>
+<div class="note">中介層（interposer）：夾在晶片與封裝基板之間的一層矽片，用來提供晶片之間的高密度連線。Chipletz 的做法是把這些連線功能做進基板，不另外加中介層。</div>
+<div class="panel"><h4>AI 加速卡物料成本占比<small>以 NVIDIA B300 為基準</small></h4>
+<div style="display:flex;height:34px;border-radius:6px;overflow:hidden;margin:10px 0 4px;font-size:13px;font-weight:700;color:#fff">
+<div style="width:12.9%;background:#d9a400;display:flex;align-items:center;justify-content:center">GPU 12.9%</div>
+<div style="width:63.2%;background:var(--cz);display:flex;align-items:center;justify-content:center">HBM 63.2%</div>
+<div style="width:23.9%;background:#7fa63a;display:flex;align-items:center;justify-content:center">封裝與電源 23.9%</div></div>
+<p class="fn">效能受電源傳輸、互連與密度限制，這三項由封裝方案決定。</p></div><div class="srcline"><b>來源</b><a href="https://www.chipletz.com/" rel="noopener" target="_blank">Chipletz 官網首頁</a>、Chipletz 投資簡報（2026/10/30）、<a href="https://resources.sw.siemens.com/en-US/case-study-chipletz" rel="noopener" target="_blank">Siemens 客戶案例</a></div>
+<h3>效能</h3>
+<div class="figs">
+<div class="fig"><img alt="晶片間互連" src="https://static.wixstatic.com/media/3147d4_f13eb4501bbb4a398885079ec1c75210~mv2.gif"/><b>晶片間互連</b><span>互連速度 2.5 倍；晶片間頻寬 8 倍</span><span class="cr">圖片來源：Chipletz 官網</span></div>
+<div class="fig"><img alt="內嵌電源" src="https://static.wixstatic.com/media/3147d4_9f36135c8f6b4f7d85bee2f69d91e9ca~mv2.gif"/><b>內嵌電源</b><span>雜訊降低 60%；HBM 速度 1.4 倍；GPU 每平方毫米效能 2 倍以上</span><span class="cr">圖片來源：Chipletz 官網</span></div>
+<div class="fig" style="display:flex;flex-direction:column;justify-content:center"><b style="font-size:26px;color:var(--cz)">160 倍</b><b>面板級運算</b><span>運算面積為 9 倍光罩中介層的 4–80 倍；最多 80 倍運算量 × 2 倍以上每平方毫米效能 ＝ 160 倍</span></div>
+</div><div class="srcline"><b>來源</b>Chipletz 投資簡報（2026/10/30）</div>
+<h3>結構與設計規則</h3>
+<div class="tbl-wrap"><table><tbody>
+<tr><th>微凸塊</th><td>最小間距 35 µm</td></tr>
+<tr><th>細線重布線層（Fine RDL）</th><td>線寬／線距／厚度 2/2/(2–4) µm；3 層、3 層堆疊導通孔；導通孔 9 µm、焊墊 15 µm</td></tr>
+<tr><th>核心層</th><td>內嵌上下兩面皆可接點的電容，用於垂直供電</td></tr>
+<tr><th>粗線重布線層（Coarse RDL）</th><td>線寬／線距／厚度 15/15/12 µm；最多 3 層、3 層堆疊導通孔；導通孔 40 µm、焊墊 65 µm</td></tr>
+<tr><th>層數</th><td>Chipletz：3-2-2-2；一般做法：6 層 CoWoS-R＋9-2-9</td></tr>
+</tbody></table></div>
+<p class="fn">2 µm／2 µm 以下的線路將成為一般商品，5 µm／5 µm 以上已是一般商品，核心層是創新所在。</p><div class="srcline"><b>來源</b>Chipletz 投資簡報（2026/10/30）</div>
+<h3>Siemens 案例中的評估設計</h3>
+<p>2023 年，Chipletz 以一顆大型 SoC 搭配 4 顆 HBM 的設計評估 Siemens 工具，去耦合電容整合在基板內；封裝尺寸約 50 mm × 65 mm，逾 8,000 條網路（nets）、約 120 萬個導通孔、逾 180,000 個元件腳位，BGA 共 2,800 顆錫球。</p>
+<div class="bar-row"><span>先前版本（矽中介層）</span><div class="bar-track"><div class="bar" style="width:100%;background:var(--ink3)"></div><span class="bar-val">16 層金屬層</span></div></div>
+<div class="bar-row"><span>Smart Substrate</span><div class="bar-track"><div class="bar" style="width:56.25%;background:var(--cz)"></div><span class="bar-val">9 層金屬層</span></div></div><div class="srcline"><b>來源</b><a href="https://resources.sw.siemens.com/en-US/case-study-chipletz" rel="noopener" target="_blank">Siemens 客戶案例</a></div>
+<h3>產品路線圖</h3>
+<div class="note">TO（tape-out）：設計定案送製造；SO（ship out）：出貨。</div>
+<div class="road">
+<div><b>TSMC CoWoS</b>比較基準<span class="v">6.4 億美元</span>token 數 1.00</div>
+<div><b>CapCore™</b><span class="m">功能驗證送樣<br/>產線認證<br/>SO 2027 Q4</span><span class="v">＋10 億美元</span>token 數 1.20</div>
+<div><b>PowerCore™ 1.0</b><span class="m">功能驗證送樣<br/>SO 2028 Q1</span><span class="v">＋30 億美元</span>token 數 1.60</div>
+<div><b>PowerCore™ 2.0</b><span class="m">TO 2026/12<br/>SO 2028 下半年</span><span class="v">＋60 億美元</span>token 數 2.00</div>
+<div><b>新系統</b>整機櫃<span class="v">—</span>token 數 160</div>
+</div>
+<p class="fn">金額為公司試算的客戶資料中心資本報酬增加額；token 數為每秒 token 數（標準化）。2028 年每 100 萬顆產品可為客戶增加 200–600 億美元獲利。</p>
+<div class="panel"><h4>客戶資料中心資本報酬增加額（公司試算）<small>橫軸為每秒 token 數（標準化）</small></h4><svg viewbox="0 0 780 190"><rect fill="var(--ink3)" height="8.0" rx="3" width="48" x="86" y="142.0"></rect><text fill="var(--ink)" font-size="12.5" font-weight="700" text-anchor="middle" x="110" y="136.0">6.4 億美元（基準）</text><text fill="var(--ink3)" font-size="12.5" text-anchor="middle" x="110" y="172">1.00</text><rect fill="var(--cz)" height="12.5" rx="3" width="48" x="226" y="137.5"></rect><text fill="var(--ink)" font-size="12.5" font-weight="700" text-anchor="middle" x="250" y="131.5">＋10 億美元</text><text fill="var(--ink3)" font-size="12.5" text-anchor="middle" x="250" y="172">1.20</text><rect fill="var(--cz)" height="37.5" rx="3" width="48" x="366" y="112.5"></rect><text fill="var(--ink)" font-size="12.5" font-weight="700" text-anchor="middle" x="390" y="106.5">＋30 億美元</text><text fill="var(--ink3)" font-size="12.5" text-anchor="middle" x="390" y="172">1.60</text><rect fill="var(--cz)" height="75.0" rx="3" width="48" x="506" y="75.0"></rect><text fill="var(--ink)" font-size="12.5" font-weight="700" text-anchor="middle" x="530" y="69.0">＋60 億美元</text><text fill="var(--ink3)" font-size="12.5" text-anchor="middle" x="530" y="172">2.00</text><rect fill="var(--cz)" height="125.0" rx="3" width="48" x="646" y="25.0"></rect><text fill="var(--ink)" font-size="12.5" font-weight="700" text-anchor="middle" x="670" y="19.0">＋100 億美元</text><text fill="var(--ink3)" font-size="12.5" text-anchor="middle" x="670" y="172">3.00</text></svg><p class="fn">試算條件：投資 40 億美元、100 MW 的資料中心，報酬率 16%，基準為 6.4 億美元；為增加的電力與散熱，每 MW 資本支出增加 200 萬美元。</p></div>
+<div><div class="flag"><span class="fh">⚑ 首批產品出貨時程說法不同</span><span class="r"><i>公司簡報</i>首批出貨目標 2027 年第四季（CapCore™）</span><span class="r"><i>Siemens 案例</i>2024 年初交付首批產品</span><span class="r"><i>LinkedIn</i>2023 年初</span></div></div><div class="srcline"><b>來源</b><a href="https://www.linkedin.com/company/chipletz" rel="noopener" target="_blank">Chipletz LinkedIn</a>、Chipletz 投資簡報（2026/10/30）、<a href="https://resources.sw.siemens.com/en-US/case-study-chipletz" rel="noopener" target="_blank">Siemens 客戶案例</a></div>
+<h3>開發案</h3>
+<div class="tbl-wrap"><table><thead><tr><th>客戶</th><th>效能</th><th>市場</th><th>進度</th><th>出貨目標</th></tr></thead><tbody>
+<tr><td>Astera Labs</td><td>超高速對外 I/O</td><td>AI 交換器</td><td>產品路線圖案；採購單（PO）與共同開發協議（JDA）待簽；設計中</td><td>2027 Q4</td></tr>
+<tr><td>HS-1（未具名）</td><td>AI 效能 1.2 倍</td><td>AI 訓練、AI 推論</td><td>既有產品改版；依 JDA 送樣數千顆</td><td>未定</td></tr>
+<tr><td>AMD</td><td>CPU 效能 1.2 倍</td><td>用戶端 CPU、伺服器 CPU、代理式 AI</td><td>展示後導入產品；依 JDA 於 2027/1 送樣</td><td>2028 Q1</td></tr>
+<tr><td>HS-2（未具名）</td><td>資料中心效能 1.6 倍</td><td>AI 訓練、AI 推論、AI 邊緣運算</td><td>可行性評估</td><td>2028 上半年</td></tr>
+</tbody></table></div>
+<p class="fn">每位客戶可為 Chipletz 帶來 10–15 億美元營收。</p><div class="srcline"><b>來源</b>Chipletz 投資簡報（2026/10/30）</div>
+<h3>市場與營收規劃</h3>
+<div class="tbl-wrap"><table><tbody>
+<tr><th>需求</th><td>1,000 億美元市場，供給不足 30%</td></tr>
+<tr><th>平均售價</th><td>台積電已建立的市場價格為 1,000–2,000 美元</td></tr>
+<tr><th>產能</th><td>已建置產能每年 100–200 萬顆</td></tr>
+<tr><th>營收</th><td>產能利用率 50% 時，每年 10–15 億美元</td></tr>
+<tr><th>擴產</th><td>正在開發更多代工製造夥伴，目標產能 10 倍</td></tr>
+</tbody></table></div><div class="srcline"><b>來源</b>Chipletz 投資簡報（2026/10/30）</div>
+<h3>設計工具與發表</h3>
+<p>2023/1/12，Siemens 宣布 Chipletz 選用其 EDA 工具開發 Smart Substrate，包括 Xpedition Substrate Integrator、Xpedition Package Designer、HyperLynx 與 Calibre 3DSTACK。Siemens 案例寫明，Chipletz 下一步重點是熱及熱造成的機械應力。</p>
+<p>2026/2，Chipletz 在 DesignCon 2026 發表晶片間高速介面論文（Enabling High-Speed Die-to-Die Interfaces），論文與簡報可在官網下載。</p><div class="srcline"><b>來源</b><a href="https://www.chipletz.com/post/chipletz-at-designcon-2026" rel="noopener" target="_blank">Chipletz 官網部落格（2026/3/6）</a>、<a href="https://newsroom.sw.siemens.com/en-US/chipletz-smart-substrate-xpedition/" rel="noopener" target="_blank">Siemens 新聞稿（2023/1/12）</a>、<a href="https://resources.sw.siemens.com/en-US/case-study-chipletz" rel="noopener" target="_blank">Siemens 客戶案例</a></div>
+</section>
+<section id="s5">
+<h2><span class="no">5</span>股東、募資與財務</h2>
+<p class="dintro">截至 <b>2026 年 11 月 30 日</b>，Chipletz 的完整財報未見公開，但可以從日月光投控與韓國 SKC 的財報附註追蹤。</p>
+<h3>日月光與 SKC 持股變化</h3>
+<p class="">截至 2026 年 9 月底，日月光透過 ISE Labs 累計投入 1,000 萬美元，持有 Chipletz 3,625,760 股、占 18.74%。SKC 累計投入約 1,568 萬美元，持股 13.10%；最近直接揭露的股數為 2,535,496 股（2026 年 6 月底），第三季未見增減。</p>
+<div class="chart4">
+<div class="legend" style="margin:0"><span><span class="sw" style="background:var(--ase)"></span>日月光（ISE Labs）</span><span><span class="sw" style="background:var(--skc)"></span>SKC</span><span class="asof">2021 年 3 月至 2026 年 9 月，依財報觀察時點排列</span></div>
+<div class="panel"><h4>持股比例<small>%</small></h4><svg aria-label="持股比例" role="img" viewbox="0 0 780 175"><line stroke="var(--line)" x1="90" x2="90" y1="20" y2="140"></line><line stroke="var(--line)" x1="195" x2="195" y1="20" y2="140"></line><line stroke="var(--line)" x1="300" x2="300" y1="20" y2="140"></line><line stroke="var(--line)" x1="405" x2="405" y1="20" y2="140"></line><line stroke="var(--line)" x1="510" x2="510" y1="20" y2="140"></line><line stroke="var(--line)" x1="615" x2="615" y1="20" y2="140"></line><line stroke="var(--line)" x1="720" x2="720" y1="20" y2="140"></line><polyline fill="none" points="90,51.2 195,51.2 300,55.9 405,58.2 510,58.3 615,58.3 720,58.3" stroke="var(--ase)" stroke-width="2.5"></polyline><circle cx="90" cy="51.2" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="90" y="41.2">20.82%</text><circle cx="195" cy="51.2" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="195" y="41.2">20.82%</text><circle cx="300" cy="55.9" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="300" y="45.9">19.43%</text><circle cx="405" cy="58.2" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="405" y="48.2">18.75%</text><circle cx="510" cy="58.3" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="510" y="48.3">18.74%</text><circle cx="615" cy="58.3" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="615" y="48.3">18.74%</text><circle cx="720" cy="58.3" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="720" y="48.3">18.74%</text><polyline fill="none" points="90,122.0 195,122.0 300,76.8 405,76.8 510,78.3 615,77.5 720,77.5" stroke="var(--skc)" stroke-width="2.5"></polyline><circle cx="90" cy="122.0" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="90" y="112.0">0%</text><circle cx="195" cy="122.0" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="195" y="112.0">0%</text><circle cx="300" cy="76.8" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="300" y="96.8">13.30%</text><circle cx="405" cy="76.8" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="405" y="96.8">13.30%</text><circle cx="510" cy="78.3" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="510" y="98.3">12.85%／13.10%*</text><circle cx="615" cy="77.5" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="615" y="97.5">13.10%</text><circle cx="720" cy="77.5" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="720" y="97.5">13.10%</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="90" y="165">2021/03</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="195" y="165">2022/12</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="300" y="165">2023/12</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="405" y="165">2024/03</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="510" y="165">2024/12</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="615" y="165">2025/12</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="720" y="165">2026/09</text></svg></div><div class="panel"><h4>累計投資金額<small>萬美元</small></h4><svg aria-label="累計投資金額" role="img" viewbox="0 0 780 175"><line stroke="var(--line)" x1="90" x2="90" y1="20" y2="140"></line><line stroke="var(--line)" x1="195" x2="195" y1="20" y2="140"></line><line stroke="var(--line)" x1="300" x2="300" y1="20" y2="140"></line><line stroke="var(--line)" x1="405" x2="405" y1="20" y2="140"></line><line stroke="var(--line)" x1="510" x2="510" y1="20" y2="140"></line><line stroke="var(--line)" x1="615" x2="615" y1="20" y2="140"></line><line stroke="var(--line)" x1="720" x2="720" y1="20" y2="140"></line><polyline fill="none" points="90,78.0 195,78.0 300,67.0 405,67.0 510,67.0 615,67.0 720,67.0" stroke="var(--ase)" stroke-width="2.5"></polyline><circle cx="90" cy="78.0" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="90" y="68.0">800</text><circle cx="195" cy="78.0" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="195" y="68.0">800</text><circle cx="300" cy="67.0" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="300" y="87.0">1,000</text><circle cx="405" cy="67.0" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="405" y="87.0">1,000</text><circle cx="510" cy="67.0" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="510" y="87.0">1,000</text><circle cx="615" cy="67.0" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="615" y="87.0">1,000</text><circle cx="720" cy="67.0" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="720" y="87.0">1,000</text><polyline fill="none" points="90,122.0 195,122.0 300,35.8 405,35.8 510,35.8 615,35.8 720,35.8" stroke="var(--skc)" stroke-width="2.5"></polyline><circle cx="90" cy="122.0" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="90" y="112.0">0</text><circle cx="195" cy="122.0" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="195" y="112.0">0</text><circle cx="300" cy="35.8" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="300" y="25.8">約 1,568</text><circle cx="405" cy="35.8" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="405" y="25.8">約 1,568</text><circle cx="510" cy="35.8" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="510" y="25.8">約 1,568</text><circle cx="615" cy="35.8" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="615" y="25.8">約 1,568</text><circle cx="720" cy="35.8" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="720" y="25.8">約 1,568</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="90" y="165">2021/03</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="195" y="165">2022/12</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="300" y="165">2023/12</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="405" y="165">2024/03</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="510" y="165">2024/12</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="615" y="165">2025/12</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="720" y="165">2026/09</text></svg></div><div class="panel"><h4>持有股份數量<small>股</small></h4><svg aria-label="持有股份數量" role="img" viewbox="0 0 780 175"><line stroke="var(--line)" x1="90" x2="90" y1="20" y2="140"></line><line stroke="var(--line)" x1="195" x2="195" y1="20" y2="140"></line><line stroke="var(--line)" x1="300" x2="300" y1="20" y2="140"></line><line stroke="var(--line)" x1="405" x2="405" y1="20" y2="140"></line><line stroke="var(--line)" x1="510" x2="510" y1="20" y2="140"></line><line stroke="var(--line)" x1="615" x2="615" y1="20" y2="140"></line><line stroke="var(--line)" x1="720" x2="720" y1="20" y2="140"></line><polyline fill="none" points="195,48.6 300,40.0 405,40.0 510,40.0 615,40.0 720,40.0" stroke="var(--ase)" stroke-width="2.5"></polyline><circle cx="195" cy="48.6" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="195" y="38.6">3,245,436</text><circle cx="300" cy="40.0" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="300" y="30.0">3,625,760</text><circle cx="405" cy="40.0" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="405" y="30.0">3,625,760</text><circle cx="510" cy="40.0" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="510" y="30.0">3,625,760</text><circle cx="615" cy="40.0" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="615" y="30.0">3,625,760</text><circle cx="720" cy="40.0" fill="var(--ase)" r="5" stroke="var(--ase)" stroke-width="2"></circle><text fill="var(--ase)" font-size="12.5" font-weight="700" text-anchor="middle" x="720" y="30.0">3,625,760</text><polyline fill="none" points="90,122.0 195,122.0 300,64.7 405,64.7 510,64.7 615,64.7 720,64.7" stroke="var(--skc)" stroke-width="2.5"></polyline><circle cx="90" cy="122.0" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="90" y="112.0">0</text><circle cx="195" cy="122.0" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="195" y="112.0">0</text><circle cx="300" cy="64.7" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="300" y="84.7">2,535,496</text><circle cx="405" cy="64.7" fill="var(--soft)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="405" y="84.7">2,535,496</text><circle cx="510" cy="64.7" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="510" y="84.7">2,535,496</text><circle cx="615" cy="64.7" fill="var(--skc)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="615" y="84.7">2,535,496</text><circle cx="720" cy="64.7" fill="var(--soft)" r="5" stroke="var(--skc)" stroke-width="2"></circle><text fill="var(--skc)" font-size="12.5" font-weight="700" text-anchor="middle" x="720" y="84.7">2,535,496</text><text fill="var(--ase)" font-size="11.5" text-anchor="middle" x="90" y="40">當月未核實</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="90" y="165">2021/03</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="195" y="165">2022/12</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="300" y="165">2023/12</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="405" y="165">2024/03</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="510" y="165">2024/12</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="615" y="165">2025/12</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="720" y="165">2026/09</text></svg></div>
+<p class="fn">* SKC 2024 年底：轉投資明細列 12.85%（圖中點位），次年財報比較欄列 13.10%。</p>
+<p class="fn">空心點表示依未見股份增減推定的股數。SKC 投資成本按首次取得日匯率折算為美元。</p>
+<p class="fn" style="color:var(--ink3)">資料來源：日月光投控合併財報及轉投資明細、SKC 年報與季報、FRED 匯率資料</p></div>
+<div class=""><b>Chipletz 股東持股與累計投資時序</b>
+<p class="fn">金額單位為萬美元，代表截至各期已投入的成本。SKC 以韓元申報，表內美元金額按 2023 年 9 月 12 日首次取得股權時的匯率估算，各期沿用同一成本。</p>
+<div class="tbl-wrap"><table><thead><tr><th>時點</th><th>日月光持股比例</th><th>日月光累計投入（萬美元）</th><th>日月光持股（股）</th><th>SKC 持股比例</th><th>SKC 累計投入（萬美元）</th><th>SKC 持股（股）</th></tr></thead><tbody>
+<tr><td>2021/03 首次投資</td><td>20.82%</td><td>800</td><td>當月股數未單獨核實</td><td>0%</td><td>0</td><td>0</td></tr>
+<tr><td>2022/12/31</td><td>20.82%</td><td>800</td><td>3,245,436</td><td>0%</td><td>0</td><td>0</td></tr>
+<tr><td>2023/12/31</td><td>19.43%</td><td>1,000</td><td>3,625,760</td><td>13.30%</td><td>約 1,568</td><td>2,535,496</td></tr>
+<tr><td>2024/03/31</td><td>18.75%</td><td>1,000</td><td>3,625,760</td><td>13.30%</td><td>約 1,568</td><td>2,535,496¹</td></tr>
+<tr><td>2024/12/31</td><td>18.74%</td><td>1,000</td><td>3,625,760</td><td><b>12.85%／13.10%</b>²</td><td>約 1,568</td><td>2,535,496</td></tr>
+<tr><td>2025/12/31</td><td>18.74%</td><td>1,000</td><td>3,625,760</td><td>13.10%</td><td>約 1,568</td><td>2,535,496</td></tr>
+<tr><td>2026/09/30</td><td>18.74%</td><td>1,000</td><td>3,625,760</td><td>13.10%</td><td>約 1,568</td><td>2,535,496¹</td></tr>
+</tbody></table></div>
+<p class="fn">¹ SKC 的兩個季底股數為推定值。2024 年第一季的股權取得與處分均為零，且該年轉投資明細的期初、期末均為 2,535,496 股。2026 年則以半年報直接列示的 2,535,496 股為基礎，核對至 9 月底仍無取得或處分紀錄，持股比例也維持 13.10%。</p>
+<p class="fn">² SKC 的 2024 年底持股比例有兩個財報數字。2024 年度轉投資明細將 2,535,496 股對應到 12.85%；2025 年財報的關聯企業持股表則將 2024 年底比較數列為 13.10%。若要比較逐年股數，採同一份轉投資明細的口徑，應讀為 2024 年底 12.85% → 2025 年底 13.10%，兩期同為 2,535,496 股，全年新增取得為零。財報未說明比例差異的原因。</p>
+<p>從股數可以確認，日月光在 2023 年確實加碼。它多投入 200 萬美元，多取得 380,324 股，持股比例卻從 20.82% 降至 19.43%。日月光年報說明，當年 9 月及 10 月認購新發行特別股時，其認購比例低於原持股比例。至於 SKC，轉投資明細顯示其自 2023 年入股後持有的股數維持不變，後續持股百分比的變化沒有伴隨追加投資。</p></div><div class="srcline"><b>來源</b><a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312522087341/d272809d20f.htm" rel="noopener" target="_blank">日月光 2021 年度 Form 20-F</a>、<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312524085380/R19.htm" rel="noopener" target="_blank">日月光 2023 年度 Form 20-F（特別股認購）</a>、<a href="https://www.chinaflashmarket.com/Uploads/Report/20240812170845649473.pdf#page=98" rel="noopener" target="_blank">日月光 2024 年第一季合併財報</a>、<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312525064603/d889608d20f.htm" rel="noopener" target="_blank">日月光 2024 年度 Form 20-F</a>、<a href="https://financialfilings.com/filings/aseh-3711/interim-quarterly-report/2026/76067414/" rel="noopener" target="_blank">日月光 2026 年第三季合併財報</a>、<a href="https://www.skc.kr/upload/ea/20240226/20240226174509343004.pdf#page=220" rel="noopener" target="_blank">SKC 2024 年股東會公報</a>、<a href="https://samara.kr/disclosure/20240516001799" rel="noopener" target="_blank">SKC 2024 年第一季報告</a>、<a href="https://kind.krx.co.kr/external/2025/03/18/001966/20250318009333/11011.htm" rel="noopener" target="_blank">SKC 2024 年度事業報告（韓國交易所 KIND）</a>、<a href="https://samara.kr/disclosure/20261116001826" rel="noopener" target="_blank">SKC 2026 年第三季報告</a>、<a href="https://fred.stlouisfed.org/data/DEXKOUS" rel="noopener" target="_blank">FRED 韓元兌美元匯率</a></div>
+<h3>日月光投資補充</h3>
+<div class="tbl-wrap"><table><tbody>
+<tr><th>持股下降原因</th><td>ISE Labs 認購新股的比例與原持股比例不同，以及 Chipletz 員工認股權行使（2024 年第三季）</td></tr>
+<tr><th>帳面價值</th><td>新台幣 2.55 億元（2024/12/31）；新台幣 1.92 億元（2025/12/31，折合 613 萬美元）</td></tr>
+<tr><th>估值</th><td>2021/3 該筆交易隱含股權估值約 3,842 萬美元</td></tr>
+<tr><th>減損</th><td>2022 年底，日月光投控對該股權投資認列減損 199.2 萬美元</td></tr>
+<tr><th>關係</th><td>日月光財報將 Chipletz 列為關聯企業，理由是日月光參與 Chipletz 董事會、對重大決策具重大影響力</td></tr>
+</tbody></table></div><div class="srcline"><b>來源</b><a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312522087341/d272809d20f.htm" rel="noopener" target="_blank">日月光 2021 年度 Form 20-F</a>、<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312523095811/d418771d20f.htm" rel="noopener" target="_blank">日月光 2022 年度 Form 20-F（投資減損）</a>、<a href="https://media-aseholdco.todayir.com/20240328173445717223975_en.pdf" rel="noopener" target="_blank">日月光 2023 年第三季合併財報</a>、<a href="https://media-aseholdco.todayir.com/20241118105437735009394_en.pdf" rel="noopener" target="_blank">日月光 2024 年第三季合併財報</a>、<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R21.htm" rel="noopener" target="_blank">日月光 2025 年度 Form 20-F</a>、<a href="https://www.skc.kr/eng/Conmmunication/pr/newsDetail.do?seq=1555" rel="noopener" target="_blank">SKC 新聞稿（2023/9/11）</a></div>
+<h3>其他股東</h3>
+<div class="tbl-wrap"><table><tbody>
+<tr><th>SKC（韓國）</th><td>2023/9/11 新聞稿：以策略投資人身分參與 Series B，取得約 12% 股權，最終比例待該輪募資結束確定；雙方同意不公開金額。韓媒同日報導相同內容<span class="tag media">媒體報導</span><sup><a href="#r29">[29]</a></sup></td></tr>
+<tr><th>AMD</th><td>SKC 新聞稿寫明 AMD 與日月光為 Chipletz 主要股東；持股比例未查到公開資料</td></tr>
+<tr><th>Applied Ventures</th><td>商業資料庫列為投資人<span class="tag third">第三方資料庫</span><sup><a href="#r35">[35]</a><a href="#r36">[36]</a></sup></td></tr>
+<tr><th>Kyocera</th><td>商業資料庫列 Kyocera Ventures<span class="tag third">第三方資料庫</span><sup><a href="#r35">[35]</a><a href="#r36">[36]</a></sup></td></tr>
+<tr><th>AMD Ventures</th><td>僅商業資料庫列為投資人<span class="tag third">第三方資料庫</span><sup><a href="#r35">[35]</a><a href="#r36">[36]</a></sup></td></tr>
+<tr class=""><th>S.E.A.（韓國）</th><td>2026/6/24，韓國玻璃基板設備商 S.E.A. 宣布策略投資，公開報導未列金額或持股比例<span class="tag media">媒體報導</span><sup><a href="#r33">[33]</a></sup></td></tr>
+</tbody></table></div><div class="srcline"><b>來源</b><a href="https://www.skc.kr/eng/Conmmunication/pr/newsDetail.do?seq=1555" rel="noopener" target="_blank">SKC 新聞稿（2023/9/11）</a>、<a href="https://www.kedglobal.com/newsView/ked202309110010" rel="noopener" target="_blank">KED Global（2023/9/11）</a>、<a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=02860166645485000" rel="noopener" target="_blank">Edaily（2026/6/24）</a>、<a href="https://www.caplight.com/company/chipletsemiconductors" rel="noopener" target="_blank">Caplight</a>、<a href="https://pitchbook.com/profiles/company/516037-06" rel="noopener" target="_blank">PitchBook</a></div>
+<h3>募資紀錄</h3>
+<div class="tbl-wrap"><table>
+<thead><tr><th>來源</th><th>輪次與日期</th><th>金額</th></tr></thead>
+<tbody>
+<tr><td>SKC 新聞稿</td><td>Series B（2023/9/11 公告）</td><td>未公開；SKC 財報：SKC 現金出資約 1,568 萬美元</td></tr>
+<tr><td>CB Insights<span class="tag third">第三方資料庫</span><sup><a href="#r37">[37]</a></sup></td><td>Series B：2023/9/11；2024/11 另有一筆融資，金額未獲核實</td><td>未列</td></tr>
+<tr><td>Caplight<span class="tag third">第三方資料庫</span><sup><a href="#r35">[35]</a></sup></td><td>Series B：2023/8/25</td><td>累計 2,325 萬美元</td></tr>
+<tr><td>PitchBook<span class="tag third">第三方資料庫</span><sup><a href="#r36">[36]</a></sup></td><td>Series A：2023/9/11（900 萬美元）；Series B：2024/2/1；早期創投輪：2024/11/1</td><td>累計 3,220 萬美元</td></tr>
+<tr class=""><td>SEC EDGAR</td><td colspan="2">以 Chipletz 搜尋，未查得由該公司申報的 Form D 或 D/A</td></tr>
+</tbody>
+</table></div>
+<span class="diff">各資料庫的輪次名稱、日期與累計金額不一致：SKC 稱 2023/9 為 Series B，PitchBook 標為 Series A；累計金額 Caplight 為 2,325 萬美元、PitchBook 為 3,220 萬美元。公司未公布募資總額。</span><div class="srcline"><b>來源</b><a href="https://www.skc.kr/eng/Conmmunication/pr/newsDetail.do?seq=1555" rel="noopener" target="_blank">SKC 新聞稿（2023/9/11）</a>、<a href="https://www.skc.kr/upload/ea/20240226/20240226174509343004.pdf#page=220" rel="noopener" target="_blank">SKC 2024 年股東會公報</a>、<a href="https://www.sec.gov/edgar/search/#/q=Chipletz&amp;dateRange=all" rel="noopener" target="_blank">SEC EDGAR 全文搜尋（Chipletz）</a>、<a href="https://www.caplight.com/company/chipletsemiconductors" rel="noopener" target="_blank">Caplight</a>、<a href="https://pitchbook.com/profiles/company/516037-06" rel="noopener" target="_blank">PitchBook</a>、<a href="https://www.cbinsights.com/company/chipletz" rel="noopener" target="_blank">CB Insights</a></div>
+<h3>財務</h3>
+<div class="chart4"><div class="panel"><h4>期末淨資產<small>萬美元</small></h4><svg aria-label="期末淨資產" role="img" viewbox="0 0 780 175"><line stroke="var(--line)" x1="70" x2="760" y1="26.0" y2="26.0"></line><text fill="var(--ink3)" font-size="11.5" text-anchor="end" x="62" y="30.0">2,000</text><line stroke="var(--line)" x1="70" x2="760" y1="68.0" y2="68.0"></line><text fill="var(--ink3)" font-size="11.5" text-anchor="end" x="62" y="72.0">1,000</text><line stroke="var(--ink2)" x1="70" x2="760" y1="110.0" y2="110.0"></line><text fill="var(--ink3)" font-size="11.5" text-anchor="end" x="62" y="114.0">0</text><line stroke="var(--line)" x1="70" x2="760" y1="131.0" y2="131.0"></line><text fill="var(--ink3)" font-size="11.5" text-anchor="end" x="62" y="135.0">-500</text><polyline fill="none" points="130,29.1 350,33.0 570,70.3 720,128.7" stroke="var(--cz)" stroke-width="2.5"></polyline><circle cx="130" cy="29.1" fill="var(--cz)" r="5"></circle><text fill="var(--cz)" font-size="13" font-weight="700" text-anchor="middle" x="130" y="19.1">1,927</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="130" y="168">2023/12/31</text><circle cx="350" cy="33.0" fill="var(--cz)" r="5"></circle><text fill="var(--cz)" font-size="13" font-weight="700" text-anchor="middle" x="350" y="23.0">1,834</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="350" y="168">2024/12/31</text><circle cx="570" cy="70.3" fill="var(--cz)" r="5"></circle><text fill="var(--cz)" font-size="13" font-weight="700" text-anchor="middle" x="570" y="60.3">946</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="570" y="168">2025/12/31</text><circle cx="720" cy="128.7" fill="#c62828" r="5"></circle><text fill="#c62828" font-size="13" font-weight="700" text-anchor="middle" x="720" y="118.7">-446</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="720" y="168">2026/09/30</text></svg></div><div class="panel"><h4>各期虧損<small>萬美元，以正數呈現虧損幅度</small></h4><svg aria-label="各期虧損" role="img" viewbox="0 0 780 190"><defs><pattern height="7" id="hatch" patterntransform="rotate(45)" patternunits="userSpaceOnUse" width="7"><rect fill="var(--soft)" height="7" width="7"></rect><line stroke="#b5452e" stroke-width="3" x1="0" x2="0" y1="0" y2="7"></line></pattern></defs><line stroke="var(--line)" x1="70" x2="760" y1="27.5" y2="27.5"></line><text fill="var(--ink3)" font-size="11.5" text-anchor="end" x="62" y="31.5">1,500</text><line stroke="var(--line)" x1="70" x2="760" y1="65.0" y2="65.0"></line><text fill="var(--ink3)" font-size="11.5" text-anchor="end" x="62" y="69.0">1,000</text><line stroke="var(--line)" x1="70" x2="760" y1="102.5" y2="102.5"></line><text fill="var(--ink3)" font-size="11.5" text-anchor="end" x="62" y="106.5">500</text><line stroke="var(--ink2)" x1="70" x2="760" y1="140.0" y2="140.0"></line><text fill="var(--ink3)" font-size="11.5" text-anchor="end" x="62" y="144.0">0</text><line stroke="var(--line)" stroke-dasharray="3 3" x1="440" x2="440" y1="20" y2="170"></line><rect fill="#7891a3" height="14.5" stroke="none" width="56" x="82" y="125.5"></rect><text fill="var(--ink)" font-size="13" font-weight="700" text-anchor="middle" x="110" y="119.5">193</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="110" y="160">2023 全年</text><rect fill="#7891a3" height="2.5" stroke="none" width="56" x="202" y="137.5"></rect><text fill="var(--ink)" font-size="13" font-weight="700" text-anchor="middle" x="230" y="131.5">33</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="230" y="160">2024 全年</text><rect fill="#7891a3" height="87.1" stroke="none" width="56" x="322" y="52.9"></rect><text fill="var(--ink)" font-size="13" font-weight="700" text-anchor="middle" x="350" y="46.9">1,161</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="350" y="160">2025 全年</text><rect fill="url(#hatch)" height="49.1" stroke="#b5452e" width="56" x="492" y="90.9"></rect><text fill="#b5452e" font-size="13" font-weight="700" text-anchor="middle" x="520" y="84.9">654.1</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="520" y="160">2025 年 1–9 月</text><rect fill="url(#hatch)" height="106.9" stroke="#b5452e" width="56" x="632" y="33.1"></rect><text fill="#b5452e" font-size="13" font-weight="700" text-anchor="middle" x="660" y="27.1">1,425</text><text fill="var(--ink3)" font-size="12" text-anchor="middle" x="660" y="160">2026 年 1–9 月</text></svg></div>
+<p class="fn">全年採 SKC 揭露的繼續營業淨損；兩個前九個月均採日月光揭露的被投資公司本期淨損。</p>
+<p class="fn" style="color:var(--ink3)">資料來源：SKC 年報及季報、日月光投控 2025 與 2026 年第三季合併財報</p></div>
+<div class="tbl-wrap"><table><thead><tr><th>時間</th><th>財務揭露（萬美元）</th></tr></thead><tbody>
+<tr><td>2021 年 3 月</td><td>該筆交易隱含股權估值約 3,842 萬美元。同一時點的總資產未查得。</td></tr>
+<tr><td>2022 年底</td><td>日月光投控對該股權投資認列減損 199.2 萬美元。</td></tr>
+<tr><td>2023 年 9–10 月</td><td>B 輪總額未獲官方確認。</td></tr>
+<tr><td>2023 年底</td><td>營收約 90 萬美元，繼續營業淨損約 193 萬美元。總資產約 1,942 萬美元，淨資產約 1,927 萬美元。</td></tr>
+<tr><td>2024 年底</td><td>營收為 0 萬美元，繼續營業淨損約 33 萬美元。總資產約 1,894 萬美元，淨資產約 1,834 萬美元。</td></tr>
+<tr><td>2025 年底</td><td>營收為 0 萬美元，繼續營業淨損約 1,161 萬美元。總資產約 1,584 萬美元，淨資產約 946 萬美元。</td></tr>
+<tr><td>2026 年 9 月底</td><td>前九個月虧損 1,425 萬美元，期末淨資產約 <b class="neg" style="color:#c62828">−446 萬美元</b>。同期營收及總資產未查得。</td></tr>
+</tbody></table></div><div class="srcline"><b>來源</b><a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312523095811/d418771d20f.htm" rel="noopener" target="_blank">日月光 2022 年度 Form 20-F（投資減損）</a>、<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R21.htm" rel="noopener" target="_blank">日月光 2025 年度 Form 20-F</a>、<a href="https://financialfilings.com/filings/aseh-3711/interim-quarterly-report/2026/76067414/" rel="noopener" target="_blank">日月光 2026 年第三季合併財報</a>、<a href="https://www.skc.kr/upload/ea/20240226/20240226174509343004.pdf#page=220" rel="noopener" target="_blank">SKC 2024 年股東會公報</a>、<a href="https://samara.kr/disclosure/20260610000521" rel="noopener" target="_blank">SKC 2025 年度修正版事業報告</a>、<a href="https://samara.kr/disclosure/20261116001826" rel="noopener" target="_blank">SKC 2026 年第三季報告</a>、<a href="https://fred.stlouisfed.org/data/DEXKOUS" rel="noopener" target="_blank">FRED 韓元兌美元匯率</a></div>
+<h3>總結</h3>
+<div class="dsum">
+<div><b>募資</b>日月光原始投資金額為 1,000 萬美元，SKC 在 2023 年 B 輪現金出資約 1,568 萬美元。S.E.A. 的金額未公開。Caplight 與 PitchBook 分別列示累計募資 2,325 萬美元及 3,220 萬美元，兩個總額均未獲官方確認。SEC EDGAR 以 Chipletz 搜尋亦未查得由該公司申報的 Form D 或 D/A。</div>
+<div><b>財務</b>2025 年虧損明顯擴大。到 2026 年 9 月底，按 SKC 的揭露口徑，負債已超過資產。現金餘額、現金流及債務到期明細缺乏公開資料，無法估算資金還可支撐多久。</div>
+<div><b>商業化</b>SKC 提及玻璃基板業務協同，S.E.A. 表示會把先進封裝設計需求納入設備開發。Siemens 已披露 Smart Substrate 示範載具完成設計及 tape-out，公開資料尚未確認量產客戶或量產訂單。</div>
+</div><div class="srcline"><b>來源</b><a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R21.htm" rel="noopener" target="_blank">日月光 2025 年度 Form 20-F</a>、<a href="https://financialfilings.com/filings/aseh-3711/interim-quarterly-report/2026/76067414/" rel="noopener" target="_blank">日月光 2026 年第三季合併財報</a>、<a href="https://www.skc.kr/eng/Conmmunication/pr/newsDetail.do?seq=1555" rel="noopener" target="_blank">SKC 新聞稿（2023/9/11）</a>、<a href="https://www.skc.kr/upload/ea/20240226/20240226174509343004.pdf#page=220" rel="noopener" target="_blank">SKC 2024 年股東會公報</a>、<a href="https://samara.kr/disclosure/20260610000521" rel="noopener" target="_blank">SKC 2025 年度修正版事業報告</a>、<a href="https://samara.kr/disclosure/20261116001826" rel="noopener" target="_blank">SKC 2026 年第三季報告</a>、<a href="https://resources.sw.siemens.com/en-US/case-study-chipletz" rel="noopener" target="_blank">Siemens 客戶案例</a>、<a href="https://www.sec.gov/edgar/search/#/q=Chipletz&amp;dateRange=all" rel="noopener" target="_blank">SEC EDGAR 全文搜尋（Chipletz）</a>、<a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=02860166645485000" rel="noopener" target="_blank">Edaily（2026/6/24）</a>、<a href="https://www.vlsi.kr/en/chipletz-smart-substrate-deep-dive-en/" rel="noopener" target="_blank">VLSI Research</a>、<a href="https://www.caplight.com/company/chipletsemiconductors" rel="noopener" target="_blank">Caplight</a>、<a href="https://pitchbook.com/profiles/company/516037-06" rel="noopener" target="_blank">PitchBook</a>、<a href="https://www.cbinsights.com/company/chipletz" rel="noopener" target="_blank">CB Insights</a></div>
+</section>
+<section id="s6">
+<h2><span class="no">6</span>玻璃基板相關資訊</h2>
+<h3 style="margin-top:0">TPK 相關：結構化玻璃核心規格</h3>
+<div class="tbl-wrap"><table><thead><tr><th></th><th>第 1 階段：結構化玻璃核心</th><th>第 2 階段：結構化玻璃核心＋內嵌元件</th></tr></thead><tbody>
+<tr><th>尺寸</th><td>510 mm × 515 mm</td><td>510 mm × 515 mm</td></tr>
+<tr><th>厚度</th><td>0.5 mm、0.8 mm</td><td>0.5 mm、0.8 mm</td></tr>
+<tr><th>結構</th><td>具凹槽（cavity）及電鍍的玻璃通孔（TGV）</td><td>具凹槽及電鍍 TGV，並內嵌元件（電容、電壓調節模組 VRM）</td></tr>
+</tbody></table></div><div class="srcline"><b>來源</b>Chipletz 投資簡報（2026/10/30）</div>
+<h3>SKC 與 Absolics</h3><p>SKC 在 2023/9/11 投資新聞稿中說明：投資 Chipletz 著眼於與其高效能運算晶片玻璃基板事業的綜效；SKC 將結合旗下玻璃基板產能與 Chipletz 的封裝設計、架構技術及客戶網絡，並共同推動研發與因應美國《晶片與科學法案》。</p>
+
+<div class="tbl-wrap"><table><tbody>
+<tr><th>公司</th><td>Absolics 為 SKC 於 2021 年設立的玻璃基板公司，工廠位於美國喬治亞州 Covington；SKC 持股 70.05%（2026/9/4）<span class="tag media">媒體報導</span><sup><a href="#r31">[31]</a></sup></td></tr>
+<tr><th>美國政府補助</th><td>美國商務部 CHIPS 先進封裝製造計畫（NAPMP）核定 Absolics 研發補助 1 億美元；另獲 CHIPS 法案生產補助 7,500 萬美元<span class="tag media">媒體報導</span><sup><a href="#r30">[30]</a></sup></td></tr>
+<tr><th>量產進度</th><td>已產出量產樣品、進入客戶認證，報導指認證客戶包括 AMD 與 AWS，目標 2026 年底量產<span class="tag media">媒體報導</span><span class="tag one">單一來源</span><sup><a href="#r32">[32]</a></sup>；Absolics 未公布已通過認證的客戶</td></tr>
+</tbody></table></div><div class="srcline"><b>來源</b><a href="https://www.skc.kr/eng/Conmmunication/pr/newsDetail.do?seq=1555" rel="noopener" target="_blank">SKC 新聞稿（2023/9/11）</a>、<a href="https://www.nist.gov/node/1872091" rel="noopener" target="_blank">美國 NIST CHIPS NAPMP 最終補助公告</a>、<a href="https://www.kedglobal.com/korean-chipmakers/newsView/ked202411220005" rel="noopener" target="_blank">KED Global（2024/11/22）</a>、<a href="https://www.etnews.com/20260904000339" rel="noopener" target="_blank">電子新聞（etnews，2026/9/4）</a>、<a href="https://www.tomshardware.com/uk/tech-industry/manufacturing/glass-substrate-roadmap-examined" rel="noopener" target="_blank">Tom's Hardware</a></div>
+</section>
+<section id="srcs"><h2><span class="no">＃</span>資料來源</h2>
+
+<div class="grp"><div><h4>公司資料</h4><ol class="src"><li id="r1" value="1"><span>Chipletz 官網首頁：<a href="https://www.chipletz.com/" rel="noopener" target="_blank">https://www.chipletz.com/</a></span></li><li id="r2" value="2"><span>Chipletz 官網 Company 頁：<a href="https://www.chipletz.com/company" rel="noopener" target="_blank">https://www.chipletz.com/company</a></span></li><li id="r3" value="3"><span>Chipletz 官網部落格（2026/3/6）：<a href="https://www.chipletz.com/post/chipletz-at-designcon-2026" rel="noopener" target="_blank">連結</a></span></li><li id="r4" value="4"><span>Chipletz LinkedIn：<a href="https://www.linkedin.com/company/chipletz" rel="noopener" target="_blank">連結</a></span></li><li id="r5" value="5">Chipletz 投資簡報〈Chipletz pitch deck 20261022 - TPK〉，各頁頁尾日期 2026/10/30，標示 Chipletz Proprietary Information（非公開，無網路連結）</li></ol></div><div><h4>股東財報與公告</h4><ol class="src"><li id="r6" value="6">日月光 2021 年度 Form 20-F：<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312522087341/d272809d20f.htm" rel="noopener" target="_blank">全文</a>、<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312522087341/R101.htm" rel="noopener" target="_blank">附註 R101</a></li><li id="r7" value="7"><span>日月光 2021 年第一季合併財報：<a href="https://media-aseholdco.todayir.com/20210629103307360451247_en.pdf" rel="noopener" target="_blank">連結</a></span></li><li id="r8" value="8">日月光 2022 年度 Form 20-F（投資減損）：<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312523095811/d418771d20f.htm" rel="noopener" target="_blank">連結</a></li><li id="r9" value="9"><span>日月光 2023 年第三季合併財報：<a href="https://media-aseholdco.todayir.com/20240328173445717223975_en.pdf" rel="noopener" target="_blank">連結</a></span></li><li id="r10" value="10">日月光 2023 年度 Form 20-F（特別股認購）：<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312524085380/R19.htm" rel="noopener" target="_blank">SEC 附註 R19</a>、<a href="https://financialfilings.com/filings/aseh-3711/annual-report/2023/34544600/" rel="noopener" target="_blank">FinancialFilings</a></li><li id="r11" value="11">日月光 2024 年第一季合併財報：<a href="https://www.chinaflashmarket.com/Uploads/Report/20240812170845649473.pdf#page=98" rel="noopener" target="_blank">連結（第 98 頁）</a></li><li id="r12" value="12"><span>日月光 2024 年第二季合併財報（含 2023/6/30 比較數，及 2023/12/31、2024/6/30 資料）：<a href="https://media-aseholdco.todayir.com/20241118105437535009394_en.pdf" rel="noopener" target="_blank">連結</a></span></li><li id="r13" value="13"><span>日月光 2024 年第三季合併財報：<a href="https://media-aseholdco.todayir.com/20241118105437735009394_en.pdf" rel="noopener" target="_blank">連結</a></span></li><li id="r14" value="14">日月光 2024 年度 Form 20-F：<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312525064603/d889608d20f.htm" rel="noopener" target="_blank">全文</a>、<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312525064603/R21.htm" rel="noopener" target="_blank">附註 R21</a>、<a href="https://financialfilings.com/filings/aseh-3711/annual-report/2024/34545218/" rel="noopener" target="_blank">FinancialFilings</a></li><li id="r15" value="15"><span>日月光 2025 年第一季合併財報（被投資公司資訊）：<a href="https://media-aseholdco.todayir.com/20251110153634318550580_en.pdf" rel="noopener" target="_blank">連結</a></span></li><li id="r16" value="16"><span>日月光 2025 年度 Form 20-F：<a href="https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/R21.htm" rel="noopener" target="_blank">SEC</a>、<a href="https://www.stocktitan.net/sec-filings/ASX/20-f-ase-technology-holding-co-ltd-files-annual-report-foreign-issuer-6a971c733d35.html" rel="noopener" target="_blank">StockTitan 轉載</a></span></li><li id="r17" value="17">日月光 2026 年第三季合併財報：<a href="https://financialfilings.com/filings/aseh-3711/interim-quarterly-report/2026/76067414/" rel="noopener" target="_blank">財報</a>、<a href="https://financialfilings.com/filings/aseh-3711/interim-quarterly-report/2026/76067022/" rel="noopener" target="_blank">附表</a></li><li id="r18" value="18"><span>SKC 新聞稿（2023/9/11）：<a href="https://www.skc.kr/eng/Conmmunication/pr/newsDetail.do?seq=1555" rel="noopener" target="_blank">電腦版</a>、<a href="https://www.skc.kr/m/eng/Conmmunication/pr/newsDetail.do?gubun=004003&amp;seq=1555" rel="noopener" target="_blank">行動版</a></span></li><li id="r19" value="19">SKC 2024 年股東會公報：<a href="https://www.skc.kr/upload/ea/20240226/20240226174509343004.pdf#page=220" rel="noopener" target="_blank">PDF（第 220 頁）</a>、<a href="https://samara.kr/disclosure/20240226005898" rel="noopener" target="_blank">文字版</a></li><li id="r20" value="20">SKC 2024 年第一季報告：<a href="https://samara.kr/disclosure/20240516001799" rel="noopener" target="_blank">連結</a></li><li id="r21" value="21">SKC 2024 年度事業報告（韓國交易所 KIND）：<a href="https://kind.krx.co.kr/external/2025/03/18/001966/20250318009333/11011.htm" rel="noopener" target="_blank">連結</a></li><li id="r22" value="22">SKC 2025 年度修正版事業報告：<a href="https://samara.kr/disclosure/20260610000521" rel="noopener" target="_blank">連結</a></li><li id="r23" value="23">SKC 2026 年第三季報告：<a href="https://samara.kr/disclosure/20261116001826" rel="noopener" target="_blank">連結</a></li></ol></div><div><h4>合作廠商與政府</h4><ol class="src"><li id="r24" value="24"><span>Siemens 新聞稿（2023/1/12）：<a href="https://newsroom.sw.siemens.com/en-US/chipletz-smart-substrate-xpedition/" rel="noopener" target="_blank">https://newsroom.sw.siemens.com/en-US/chipletz-smart-substrate-xpedition/</a></span></li><li id="r25" value="25"><span>Siemens 客戶案例：<a href="https://resources.sw.siemens.com/en-US/case-study-chipletz" rel="noopener" target="_blank">英文版</a>、<a href="https://resources.sw.siemens.com/pt-BR/case-study-chipletz" rel="noopener" target="_blank">葡文版（載有首批產品交付時程）</a>、<a href="https://resources.sw.siemens.com/zh-TW/case-study-chipletz/" rel="noopener" target="_blank">繁中版</a></span></li><li id="r26" value="26"><span>Applied Materials 2025 Leaders Roundtable Report：<a href="https://www.appliedmaterials.com/content/dam/site/company/news/doc/newsroom/2025-leaders-roundtable-report.pdf.coredownload.inline.pdf" rel="noopener" target="_blank">連結</a></span></li><li id="r27" value="27"><span>美國 NIST CHIPS NAPMP 最終補助公告：<a href="https://www.nist.gov/node/1872091" rel="noopener" target="_blank">連結</a></span></li><li id="r28" value="28">SEC EDGAR 全文搜尋（Chipletz）：<a href="https://www.sec.gov/edgar/search/#/q=Chipletz&amp;dateRange=all" rel="noopener" target="_blank">連結</a></li></ol></div><div><h4>媒體報導</h4><ol class="src"><li id="r29" value="29"><span>KED Global（2023/9/11）：<a href="https://www.kedglobal.com/newsView/ked202309110010" rel="noopener" target="_blank">連結</a></span></li><li id="r30" value="30"><span>KED Global（2024/11/22）：<a href="https://www.kedglobal.com/korean-chipmakers/newsView/ked202411220005" rel="noopener" target="_blank">連結</a></span></li><li id="r31" value="31"><span>電子新聞（etnews，2026/9/4）：<a href="https://www.etnews.com/20260904000339" rel="noopener" target="_blank">連結</a></span></li><li id="r32" value="32"><span>Tom's Hardware，玻璃基板發展藍圖：<a href="https://www.tomshardware.com/uk/tech-industry/manufacturing/glass-substrate-roadmap-examined" rel="noopener" target="_blank">連結</a></span></li><li id="r33" value="33">Edaily（2026/6/24），S.E.A. 策略投資報導：<a href="https://www.edaily.co.kr/News/Read?mediaCodeNo=257&amp;newsId=02860166645485000" rel="noopener" target="_blank">連結</a></li><li id="r34" value="34">VLSI Research，Smart Substrate 技術與商業化分析：<a href="https://www.vlsi.kr/en/chipletz-smart-substrate-deep-dive-en/" rel="noopener" target="_blank">連結</a></li></ol></div><div><h4>商業資料庫及其他</h4><ol class="src"><li id="r35" value="35"><span>Caplight：<a href="https://www.caplight.com/company/chipletsemiconductors" rel="noopener" target="_blank">連結</a></span></li><li id="r36" value="36"><span>PitchBook：<a href="https://pitchbook.com/profiles/company/516037-06" rel="noopener" target="_blank">連結</a></span></li><li id="r37" value="37"><span>CB Insights：<a href="https://www.cbinsights.com/company/chipletz" rel="noopener" target="_blank">公司頁</a>、<a href="https://www.cbinsights.com/company/chipletz/financials" rel="noopener" target="_blank">募資與投資人頁</a></span></li><li id="r38" value="38"><span>Justia 專利（發明人 Bryan Black）：<a href="https://patents.justia.com/inventor/bryan-black" rel="noopener" target="_blank">連結</a></span></li><li id="r39" value="39"><span>Justia 專利（權利人 Chipletz, Inc.）：<a href="https://patents.justia.com/assignee/chipletz-inc" rel="noopener" target="_blank">連結</a></span></li><li id="r40" value="40">FRED 韓元兌美元匯率：<a href="https://fred.stlouisfed.org/data/DEXKOUS" rel="noopener" target="_blank">每日即期匯率</a>、<a href="https://fred.stlouisfed.org/data/AEXKOUS" rel="noopener" target="_blank">年度平均匯率</a></li></ol></div></div></section>
+</div></body></html>
